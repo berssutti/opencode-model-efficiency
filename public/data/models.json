@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:17:32.763Z",
+  "generated_at": "2026-11-29T15:20:07.966Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
@@ -646,9 +646,9 @@
       "context": 1048576,
       "max_output": 65536,
       "prices": {
-        "input": 2,
-        "output": 10,
-        "cache_read": 0.1,
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2,
         "cache_write": null
       },
       "price_overrides": [],
@@ -659,7 +659,7 @@
       "training": false,
       "limited_regions": false,
       "free": false,
-      "has_pricing_complexity": true
+      "has_pricing_complexity": false
     },
     {
       "id": "hy4",

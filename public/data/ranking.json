@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:17:32.763Z",
+  "generated_at": "2026-11-29T15:20:07.966Z",
   "intelligence_index_version": "5",
   "plans": {
     "go": {
@@ -217,14 +217,14 @@
         {
           "id": "gemini-4-argon",
           "name": "Gemini 4 Argon",
-          "score": 2.7,
-          "raw_score": 487.7082,
+          "score": 1.4,
+          "raw_score": 243.8541,
           "index": 57.4,
           "cost_per_task_aa": 7.0616,
-          "cost_per_task_opencode": 3.5308,
-          "adjustment_factor": 0.5,
+          "cost_per_task_opencode": 7.0616,
+          "adjustment_factor": 1,
           "monthly_limit": 30,
-          "franchise_pct_per_task": 0.11769333,
+          "franchise_pct_per_task": 0.23538667,
           "training": false,
           "limited_regions": false
         },
@@ -483,20 +483,6 @@
           "limited_regions": false
         },
         {
-          "id": "gemini-4-argon",
-          "name": "Gemini 4 Argon",
-          "score": 2.9,
-          "raw_score": 429.0812,
-          "index": 50.5,
-          "cost_per_task_aa": 7.0616,
-          "cost_per_task_opencode": 3.5308,
-          "adjustment_factor": 0.5,
-          "monthly_limit": 30,
-          "franchise_pct_per_task": 0.11769333,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "deepseek-v4-pro",
           "name": "DeepSeek V4 Pro",
           "score": 2.7,
@@ -507,6 +493,20 @@
           "adjustment_factor": 0.5,
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.05897,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "gemini-4-argon",
+          "name": "Gemini 4 Argon",
+          "score": 1.5,
+          "raw_score": 214.5406,
+          "index": 50.5,
+          "cost_per_task_aa": 7.0616,
+          "cost_per_task_opencode": 7.0616,
+          "adjustment_factor": 1,
+          "monthly_limit": 30,
+          "franchise_pct_per_task": 0.23538667,
           "training": false,
           "limited_regions": false
         },
@@ -767,20 +767,6 @@
           "limited_regions": false
         },
         {
-          "id": "gemini-4-argon",
-          "name": "Gemini 4 Argon",
-          "score": 5.5,
-          "raw_score": 1950.8327,
-          "index": 57.4,
-          "cost_per_task_aa": 7.0616,
-          "cost_per_task_opencode": 3.5308,
-          "adjustment_factor": 0.5,
-          "monthly_limit": 120,
-          "franchise_pct_per_task": 0.02942333,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "kimi-k3.1-pro",
           "name": "Kimi K3.1 Pro",
           "score": 4.7,
@@ -791,6 +777,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 120,
           "franchise_pct_per_task": 0.03067667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "gemini-4-argon",
+          "name": "Gemini 4 Argon",
+          "score": 2.7,
+          "raw_score": 975.4163,
+          "index": 57.4,
+          "cost_per_task_aa": 7.0616,
+          "cost_per_task_opencode": 7.0616,
+          "adjustment_factor": 1,
+          "monthly_limit": 120,
+          "franchise_pct_per_task": 0.05884667,
           "training": false,
           "limited_regions": false
         },
@@ -1035,20 +1035,6 @@
           "limited_regions": false
         },
         {
-          "id": "gemini-4-argon",
-          "name": "Gemini 4 Argon",
-          "score": 5.8,
-          "raw_score": 1716.3249,
-          "index": 50.5,
-          "cost_per_task_aa": 7.0616,
-          "cost_per_task_opencode": 3.5308,
-          "adjustment_factor": 0.5,
-          "monthly_limit": 120,
-          "franchise_pct_per_task": 0.02942333,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "deepseek-v4-pro",
           "name": "DeepSeek V4 Pro",
           "score": 5.3,
@@ -1073,6 +1059,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 120,
           "franchise_pct_per_task": 0.03067667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "gemini-4-argon",
+          "name": "Gemini 4 Argon",
+          "score": 2.9,
+          "raw_score": 858.1625,
+          "index": 50.5,
+          "cost_per_task_aa": 7.0616,
+          "cost_per_task_opencode": 7.0616,
+          "adjustment_factor": 1,
+          "monthly_limit": 120,
+          "franchise_pct_per_task": 0.05884667,
           "training": false,
           "limited_regions": false
         },
