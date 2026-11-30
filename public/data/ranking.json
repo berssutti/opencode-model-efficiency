@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:20:07.966Z",
+  "generated_at": "2026-11-30T18:48:59.973Z",
   "intelligence_index_version": "5",
   "plans": {
     "go": {
@@ -215,6 +215,20 @@
           "limited_regions": false
         },
         {
+          "id": "step-5",
+          "name": "Step 5",
+          "score": 1.6,
+          "raw_score": 283.0524,
+          "index": 47.8,
+          "cost_per_task_aa": 2.5331,
+          "cost_per_task_opencode": 2.5331,
+          "adjustment_factor": 1,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.16887333,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "gemini-4-argon",
           "name": "Gemini 4 Argon",
           "score": 1.4,
@@ -239,20 +253,6 @@
           "adjustment_factor": 1,
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.21787333,
-          "training": false,
-          "limited_regions": false
-        },
-        {
-          "id": "step-5-preview",
-          "name": "Step 5 Preview",
-          "score": 0.8,
-          "raw_score": 140.9488,
-          "index": 37,
-          "cost_per_task_aa": 3.9376,
-          "cost_per_task_opencode": 3.9376,
-          "adjustment_factor": 1,
-          "monthly_limit": 15,
-          "franchise_pct_per_task": 0.26250667,
           "training": false,
           "limited_regions": false
         },
@@ -497,6 +497,20 @@
           "limited_regions": false
         },
         {
+          "id": "step-5",
+          "name": "Step 5",
+          "score": 1.6,
+          "raw_score": 239.2326,
+          "index": 40.4,
+          "cost_per_task_aa": 2.5331,
+          "cost_per_task_opencode": 2.5331,
+          "adjustment_factor": 1,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.16887333,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "gemini-4-argon",
           "name": "Gemini 4 Argon",
           "score": 1.5,
@@ -521,20 +535,6 @@
           "adjustment_factor": 1,
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.21787333,
-          "training": false,
-          "limited_regions": false
-        },
-        {
-          "id": "step-5-preview",
-          "name": "Step 5 Preview",
-          "score": 0.7,
-          "raw_score": 108.5687,
-          "index": 28.5,
-          "cost_per_task_aa": 3.9376,
-          "cost_per_task_opencode": 3.9376,
-          "adjustment_factor": 1,
-          "monthly_limit": 15,
-          "franchise_pct_per_task": 0.26250667,
           "training": false,
           "limited_regions": false
         },
@@ -781,6 +781,20 @@
           "limited_regions": false
         },
         {
+          "id": "step-5",
+          "name": "Step 5",
+          "score": 3.2,
+          "raw_score": 1132.2095,
+          "index": 47.8,
+          "cost_per_task_aa": 2.5331,
+          "cost_per_task_opencode": 2.5331,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.04221833,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "gemini-4-argon",
           "name": "Gemini 4 Argon",
           "score": 2.7,
@@ -805,20 +819,6 @@
           "adjustment_factor": 1,
           "monthly_limit": 60,
           "franchise_pct_per_task": 0.05446833,
-          "training": false,
-          "limited_regions": false
-        },
-        {
-          "id": "step-5-preview",
-          "name": "Step 5 Preview",
-          "score": 1.6,
-          "raw_score": 563.7952,
-          "index": 37,
-          "cost_per_task_aa": 3.9376,
-          "cost_per_task_opencode": 3.9376,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.06562667,
           "training": false,
           "limited_regions": false
         },
@@ -1063,6 +1063,20 @@
           "limited_regions": false
         },
         {
+          "id": "step-5",
+          "name": "Step 5",
+          "score": 3.2,
+          "raw_score": 956.9302,
+          "index": 40.4,
+          "cost_per_task_aa": 2.5331,
+          "cost_per_task_opencode": 2.5331,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.04221833,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "gemini-4-argon",
           "name": "Gemini 4 Argon",
           "score": 2.9,
@@ -1087,20 +1101,6 @@
           "adjustment_factor": 1,
           "monthly_limit": 60,
           "franchise_pct_per_task": 0.05446833,
-          "training": false,
-          "limited_regions": false
-        },
-        {
-          "id": "step-5-preview",
-          "name": "Step 5 Preview",
-          "score": 1.5,
-          "raw_score": 434.2747,
-          "index": 28.5,
-          "cost_per_task_aa": 3.9376,
-          "cost_per_task_opencode": 3.9376,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.06562667,
           "training": false,
           "limited_regions": false
         },
@@ -1154,11 +1154,6 @@
           "reason": "sem correspondência na Artificial Analysis"
         },
         {
-          "id": "kimi-k2.7-code",
-          "name": "Kimi K2.7 Code",
-          "reason": "sem Engineering Index na Artificial Analysis"
-        },
-        {
           "id": "kimi-k3",
           "name": "Kimi K3",
           "reason": "sem Engineering Index na Artificial Analysis"
@@ -1179,19 +1174,9 @@
           "reason": "modelo gratuito — não consome franquia"
         },
         {
-          "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
-          "reason": "modelo gratuito — não consome franquia"
-        },
-        {
           "id": "longcat-2.5",
           "name": "LongCat-2.5",
           "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
-          "id": "hungerg-free",
-          "name": "HungerG Free",
-          "reason": "modelo gratuito — não consome franquia"
         },
         {
           "id": "jev-1.14",
@@ -1221,6 +1206,11 @@
         {
           "id": "gemini-embedding-2",
           "name": "Gemini Embedding 2",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "hy4-flash",
+          "name": "Hy4 flash",
           "reason": "sem correspondência na Artificial Analysis"
         }
       ],
@@ -1241,11 +1231,6 @@
           "reason": "sem correspondência na Artificial Analysis"
         },
         {
-          "id": "kimi-k2.7-code",
-          "name": "Kimi K2.7 Code",
-          "reason": "sem Intelligence Index na Artificial Analysis"
-        },
-        {
           "id": "kimi-k3",
           "name": "Kimi K3",
           "reason": "sem Intelligence Index na Artificial Analysis"
@@ -1266,19 +1251,9 @@
           "reason": "modelo gratuito — não consome franquia"
         },
         {
-          "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
-          "reason": "modelo gratuito — não consome franquia"
-        },
-        {
           "id": "longcat-2.5",
           "name": "LongCat-2.5",
           "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
-          "id": "hungerg-free",
-          "name": "HungerG Free",
-          "reason": "modelo gratuito — não consome franquia"
         },
         {
           "id": "jev-1.14",
@@ -1308,6 +1283,11 @@
         {
           "id": "gemini-embedding-2",
           "name": "Gemini Embedding 2",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "hy4-flash",
+          "name": "Hy4 flash",
           "reason": "sem correspondência na Artificial Analysis"
         }
       ]
@@ -1330,11 +1310,6 @@
           "reason": "sem correspondência na Artificial Analysis"
         },
         {
-          "id": "kimi-k2.7-code",
-          "name": "Kimi K2.7 Code",
-          "reason": "sem Engineering Index na Artificial Analysis"
-        },
-        {
           "id": "kimi-k3",
           "name": "Kimi K3",
           "reason": "sem Engineering Index na Artificial Analysis"
@@ -1355,19 +1330,9 @@
           "reason": "modelo gratuito — não consome franquia"
         },
         {
-          "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
-          "reason": "modelo gratuito — não consome franquia"
-        },
-        {
           "id": "longcat-2.5",
           "name": "LongCat-2.5",
           "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
-          "id": "hungerg-free",
-          "name": "HungerG Free",
-          "reason": "modelo gratuito — não consome franquia"
         },
         {
           "id": "jev-1.14",
@@ -1397,6 +1362,11 @@
         {
           "id": "gemini-embedding-2",
           "name": "Gemini Embedding 2",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "hy4-flash",
+          "name": "Hy4 flash",
           "reason": "sem correspondência na Artificial Analysis"
         }
       ],
@@ -1417,11 +1387,6 @@
           "reason": "sem correspondência na Artificial Analysis"
         },
         {
-          "id": "kimi-k2.7-code",
-          "name": "Kimi K2.7 Code",
-          "reason": "sem Intelligence Index na Artificial Analysis"
-        },
-        {
           "id": "kimi-k3",
           "name": "Kimi K3",
           "reason": "sem Intelligence Index na Artificial Analysis"
@@ -1442,19 +1407,9 @@
           "reason": "modelo gratuito — não consome franquia"
         },
         {
-          "id": "hy4-flash-free",
-          "name": "Hy4 flash Free",
-          "reason": "modelo gratuito — não consome franquia"
-        },
-        {
           "id": "longcat-2.5",
           "name": "LongCat-2.5",
           "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
-          "id": "hungerg-free",
-          "name": "HungerG Free",
-          "reason": "modelo gratuito — não consome franquia"
         },
         {
           "id": "jev-1.14",
@@ -1484,6 +1439,11 @@
         {
           "id": "gemini-embedding-2",
           "name": "Gemini Embedding 2",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "hy4-flash",
+          "name": "Hy4 flash",
           "reason": "sem correspondência na Artificial Analysis"
         }
       ]

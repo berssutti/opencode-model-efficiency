@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:20:07.966Z",
+  "generated_at": "2026-11-30T18:48:59.973Z",
   "intelligence_index_version": "5",
   "models": [
     {
@@ -157,20 +157,6 @@
       }
     },
     {
-      "opencode_id": "kimi-k2.7-code",
-      "slug": "kimi-k2-7-code",
-      "name": "Kimi K2.7 Code",
-      "creator": "Kimi",
-      "intelligence_index": null,
-      "engineering_index": null,
-      "cost_per_task": null,
-      "prices": {
-        "input": 0.95,
-        "output": 4,
-        "cache_read": 0.19
-      }
-    },
-    {
       "opencode_id": "kimi-k3",
       "slug": "kimi-k3",
       "name": "Kimi K3 (Max)",
@@ -238,20 +224,6 @@
         "input": 0.15,
         "output": 0.6,
         "cache_read": 0.015
-      }
-    },
-    {
-      "opencode_id": "step-5-preview",
-      "slug": "step-5",
-      "name": "Step 5 Preview",
-      "creator": "StepFun",
-      "intelligence_index": 28.5,
-      "engineering_index": 37,
-      "cost_per_task": 3.9376,
-      "prices": {
-        "input": 1,
-        "output": 2.7,
-        "cache_read": 0.1
       }
     },
     {
@@ -350,6 +322,20 @@
         "input": 1.5,
         "output": 4.5,
         "cache_read": 0.075
+      }
+    },
+    {
+      "opencode_id": "step-5",
+      "slug": "step-5",
+      "name": "Step 5",
+      "creator": "StepFun",
+      "intelligence_index": 40.4,
+      "engineering_index": 47.8,
+      "cost_per_task": 2.5331,
+      "prices": {
+        "input": 1,
+        "output": 2.7,
+        "cache_read": 0.1
       }
     }
   ]
