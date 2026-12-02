@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:48:59.973Z",
+  "generated_at": "2026-12-02T01:47:19.157Z",
   "intelligence_index_version": "5",
   "plans": {
     "go": {
@@ -1159,11 +1159,6 @@
           "reason": "sem Engineering Index na Artificial Analysis"
         },
         {
-          "id": "beam-free",
-          "name": "Beam Free",
-          "reason": "modelo gratuito — não consome franquia"
-        },
-        {
           "id": "qwen3.7-plus",
           "name": "Qwen3.7 Plus",
           "reason": "sem Engineering Index na Artificial Analysis"
@@ -1212,6 +1207,11 @@
           "id": "hy4-flash",
           "name": "Hy4 flash",
           "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "beam-contributor",
+          "name": "Beam Contributor",
+          "reason": "modelo gratuito — não consome franquia"
         }
       ],
       "general": [
@@ -1234,11 +1234,6 @@
           "id": "kimi-k3",
           "name": "Kimi K3",
           "reason": "sem Intelligence Index na Artificial Analysis"
-        },
-        {
-          "id": "beam-free",
-          "name": "Beam Free",
-          "reason": "modelo gratuito — não consome franquia"
         },
         {
           "id": "qwen3.7-plus",
@@ -1289,6 +1284,11 @@
           "id": "hy4-flash",
           "name": "Hy4 flash",
           "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "beam-contributor",
+          "name": "Beam Contributor",
+          "reason": "modelo gratuito — não consome franquia"
         }
       ]
     },
@@ -1315,11 +1315,6 @@
           "reason": "sem Engineering Index na Artificial Analysis"
         },
         {
-          "id": "beam-free",
-          "name": "Beam Free",
-          "reason": "modelo gratuito — não consome franquia"
-        },
-        {
           "id": "qwen3.7-plus",
           "name": "Qwen3.7 Plus",
           "reason": "sem Engineering Index na Artificial Analysis"
@@ -1368,6 +1363,11 @@
           "id": "hy4-flash",
           "name": "Hy4 flash",
           "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "beam-contributor",
+          "name": "Beam Contributor",
+          "reason": "modelo gratuito — não consome franquia"
         }
       ],
       "general": [
@@ -1390,11 +1390,6 @@
           "id": "kimi-k3",
           "name": "Kimi K3",
           "reason": "sem Intelligence Index na Artificial Analysis"
-        },
-        {
-          "id": "beam-free",
-          "name": "Beam Free",
-          "reason": "modelo gratuito — não consome franquia"
         },
         {
           "id": "qwen3.7-plus",
@@ -1445,6 +1440,11 @@
           "id": "hy4-flash",
           "name": "Hy4 flash",
           "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "beam-contributor",
+          "name": "Beam Contributor",
+          "reason": "modelo gratuito — não consome franquia"
         }
       ]
     }

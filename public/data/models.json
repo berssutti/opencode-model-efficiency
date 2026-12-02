@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T18:48:59.973Z",
+  "generated_at": "2026-12-02T01:47:19.157Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
@@ -445,27 +445,6 @@
       "has_pricing_complexity": false
     },
     {
-      "id": "beam-free",
-      "name": "Beam Free",
-      "description": "Sparse mixture-of-experts reasoning model with 23B active parameters for coding and agentic workflows",
-      "family": "beam-free",
-      "open_weights": true,
-      "context": 1048576,
-      "max_output": 131072,
-      "prices": {
-        "input": 0,
-        "output": 0,
-        "cache_read": 0,
-        "cache_write": null
-      },
-      "price_overrides": [],
-      "monthly_usage": null,
-      "training": false,
-      "limited_regions": true,
-      "free": true,
-      "has_pricing_complexity": false
-    },
-    {
       "id": "qwen3.8-max",
       "name": "Qwen3.8 Max",
       "description": "2.4-trillion-parameter multimodal flagship for coding, professional work, and long-horizon agentic workflows",
@@ -882,6 +861,27 @@
       "training": false,
       "limited_regions": false,
       "free": false,
+      "has_pricing_complexity": false
+    },
+    {
+      "id": "beam-contributor",
+      "name": "Beam Contributor",
+      "description": "Sparse mixture-of-experts reasoning model with 23B active parameters for coding and agentic workflows",
+      "family": "beam",
+      "open_weights": true,
+      "context": 1048576,
+      "max_output": 131072,
+      "prices": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0,
+        "cache_write": null
+      },
+      "price_overrides": [],
+      "monthly_usage": null,
+      "training": true,
+      "limited_regions": true,
+      "free": true,
       "has_pricing_complexity": false
     }
   ]
