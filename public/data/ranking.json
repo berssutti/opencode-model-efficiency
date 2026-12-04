@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:43:33.510Z",
+  "generated_at": "2026-12-04T14:33:44.858Z",
   "intelligence_index_version": "5",
   "plans": {
     "go": {
@@ -239,6 +239,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.218,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "glm-5.4",
+          "name": "GLM-5.4",
+          "score": 0.8,
+          "raw_score": 141.7323,
+          "index": 48,
+          "cost_per_task_aa": 5.08,
+          "cost_per_task_opencode": 5.08,
+          "adjustment_factor": 1,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.33866667,
           "training": false,
           "limited_regions": false
         },
@@ -521,6 +535,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.218,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "glm-5.4",
+          "name": "GLM-5.4",
+          "score": 0.8,
+          "raw_score": 124.0157,
+          "index": 42,
+          "cost_per_task_aa": 5.08,
+          "cost_per_task_opencode": 5.08,
+          "adjustment_factor": 1,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.33866667,
           "training": false,
           "limited_regions": false
         },
@@ -809,6 +837,20 @@
           "limited_regions": false
         },
         {
+          "id": "glm-5.4",
+          "name": "GLM-5.4",
+          "score": 1.6,
+          "raw_score": 566.9291,
+          "index": 48,
+          "cost_per_task_aa": 5.08,
+          "cost_per_task_opencode": 5.08,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.08466667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "gemini-4-argon",
           "name": "Gemini 4 Argon",
           "score": 1.4,
@@ -1091,6 +1133,20 @@
           "limited_regions": false
         },
         {
+          "id": "glm-5.4",
+          "name": "GLM-5.4",
+          "score": 1.7,
+          "raw_score": 496.063,
+          "index": 42,
+          "cost_per_task_aa": 5.08,
+          "cost_per_task_opencode": 5.08,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.08466667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "gemini-4-argon",
           "name": "Gemini 4 Argon",
           "score": 1.5,
@@ -1212,6 +1268,11 @@
           "id": "beam-contributor",
           "name": "Beam Contributor",
           "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "minimax-m4",
+          "name": "MiniMax M4",
+          "reason": "sem correspondência na Artificial Analysis"
         }
       ],
       "general": [
@@ -1289,6 +1350,11 @@
           "id": "beam-contributor",
           "name": "Beam Contributor",
           "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "minimax-m4",
+          "name": "MiniMax M4",
+          "reason": "sem correspondência na Artificial Analysis"
         }
       ]
     },
@@ -1368,6 +1434,11 @@
           "id": "beam-contributor",
           "name": "Beam Contributor",
           "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "minimax-m4",
+          "name": "MiniMax M4",
+          "reason": "sem correspondência na Artificial Analysis"
         }
       ],
       "general": [
@@ -1445,6 +1516,11 @@
           "id": "beam-contributor",
           "name": "Beam Contributor",
           "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "minimax-m4",
+          "name": "MiniMax M4",
+          "reason": "sem correspondência na Artificial Analysis"
         }
       ]
     }

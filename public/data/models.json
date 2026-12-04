@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:43:33.510Z",
+  "generated_at": "2026-12-04T14:33:44.858Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
@@ -427,7 +427,7 @@
       "family": "minimax-m-flash",
       "open_weights": true,
       "context": 1000000,
-      "max_output": 512000,
+      "max_output": 524288,
       "prices": {
         "input": 0.15,
         "output": 0.6,
@@ -882,6 +882,54 @@
       "training": true,
       "limited_regions": true,
       "free": true,
+      "has_pricing_complexity": false
+    },
+    {
+      "id": "glm-5.4",
+      "name": "GLM-5.4",
+      "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+      "family": "glm",
+      "open_weights": false,
+      "context": 1000000,
+      "max_output": 131072,
+      "prices": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26,
+        "cache_write": null
+      },
+      "price_overrides": [],
+      "monthly_usage": {
+        "go": 15,
+        "go_plus": 60
+      },
+      "training": false,
+      "limited_regions": false,
+      "free": false,
+      "has_pricing_complexity": false
+    },
+    {
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "description": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
+      "family": "minimax-m",
+      "open_weights": false,
+      "context": 1000000,
+      "max_output": 262144,
+      "prices": {
+        "input": 0.8,
+        "output": 3.1,
+        "cache_read": 0.05,
+        "cache_write": null
+      },
+      "price_overrides": [],
+      "monthly_usage": {
+        "go": 15,
+        "go_plus": 60
+      },
+      "training": false,
+      "limited_regions": false,
+      "free": false,
       "has_pricing_complexity": false
     }
   ]

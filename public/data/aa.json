@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:43:33.510Z",
+  "generated_at": "2026-12-04T14:33:44.858Z",
   "intelligence_index_version": "5",
   "models": [
     {
@@ -336,6 +336,20 @@
         "input": 1,
         "output": 2.7,
         "cache_read": 0.1
+      }
+    },
+    {
+      "opencode_id": "glm-5.4",
+      "slug": "glm-5-4",
+      "name": "GLM-5.4 (Max)",
+      "creator": "Z AI",
+      "intelligence_index": 42,
+      "engineering_index": 48,
+      "cost_per_task": 5.08,
+      "prices": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26
       }
     }
   ]
