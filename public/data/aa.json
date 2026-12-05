@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:33:44.858Z",
+  "generated_at": "2026-12-05T15:25:10.383Z",
   "intelligence_index_version": "5",
   "models": [
     {
@@ -350,6 +350,20 @@
         "input": 1.4,
         "output": 4.4,
         "cache_read": 0.26
+      }
+    },
+    {
+      "opencode_id": "minimax-m4",
+      "slug": "minimax-m4",
+      "name": "MiniMax-M4",
+      "creator": "MiniMax",
+      "intelligence_index": 47,
+      "engineering_index": 51,
+      "cost_per_task": 1.74,
+      "prices": {
+        "input": 0.8,
+        "output": 3.1,
+        "cache_read": 0.05
       }
     }
   ]

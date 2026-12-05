@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T14:33:44.858Z",
+  "generated_at": "2026-12-05T15:25:10.383Z",
   "intelligence_index_version": "5",
   "plans": {
     "go": {
@@ -225,6 +225,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.09866667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "minimax-m4",
+          "name": "MiniMax M4",
+          "score": 2.5,
+          "raw_score": 439.6552,
+          "index": 51,
+          "cost_per_task_aa": 1.74,
+          "cost_per_task_opencode": 1.74,
+          "adjustment_factor": 1,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.116,
           "training": false,
           "limited_regions": false
         },
@@ -507,6 +521,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.09866667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "minimax-m4",
+          "name": "MiniMax M4",
+          "score": 2.7,
+          "raw_score": 405.1724,
+          "index": 47,
+          "cost_per_task_aa": 1.74,
+          "cost_per_task_opencode": 1.74,
+          "adjustment_factor": 1,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.116,
           "training": false,
           "limited_regions": false
         },
@@ -809,6 +837,20 @@
           "limited_regions": false
         },
         {
+          "id": "minimax-m4",
+          "name": "MiniMax M4",
+          "score": 5,
+          "raw_score": 1758.6207,
+          "index": 51,
+          "cost_per_task_aa": 1.74,
+          "cost_per_task_opencode": 1.74,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.029,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "kimi-k3.1-pro",
           "name": "Kimi K3.1 Pro",
           "score": 4.7,
@@ -1091,6 +1133,20 @@
           "limited_regions": false
         },
         {
+          "id": "minimax-m4",
+          "name": "MiniMax M4",
+          "score": 5.5,
+          "raw_score": 1620.6897,
+          "index": 47,
+          "cost_per_task_aa": 1.74,
+          "cost_per_task_opencode": 1.74,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.029,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "deepseek-v4-pro",
           "name": "DeepSeek V4 Pro",
           "score": 5.2,
@@ -1268,11 +1324,6 @@
           "id": "beam-contributor",
           "name": "Beam Contributor",
           "reason": "modelo gratuito — não consome franquia"
-        },
-        {
-          "id": "minimax-m4",
-          "name": "MiniMax M4",
-          "reason": "sem correspondência na Artificial Analysis"
         }
       ],
       "general": [
@@ -1350,11 +1401,6 @@
           "id": "beam-contributor",
           "name": "Beam Contributor",
           "reason": "modelo gratuito — não consome franquia"
-        },
-        {
-          "id": "minimax-m4",
-          "name": "MiniMax M4",
-          "reason": "sem correspondência na Artificial Analysis"
         }
       ]
     },
@@ -1434,11 +1480,6 @@
           "id": "beam-contributor",
           "name": "Beam Contributor",
           "reason": "modelo gratuito — não consome franquia"
-        },
-        {
-          "id": "minimax-m4",
-          "name": "MiniMax M4",
-          "reason": "sem correspondência na Artificial Analysis"
         }
       ],
       "general": [
@@ -1516,11 +1557,6 @@
           "id": "beam-contributor",
           "name": "Beam Contributor",
           "reason": "modelo gratuito — não consome franquia"
-        },
-        {
-          "id": "minimax-m4",
-          "name": "MiniMax M4",
-          "reason": "sem correspondência na Artificial Analysis"
         }
       ]
     }
