@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:25:10.383Z",
+  "generated_at": "2026-12-06T15:27:35.211Z",
   "intelligence_index_version": "5",
   "plans": {
     "go": {
@@ -1324,6 +1324,11 @@
           "id": "beam-contributor",
           "name": "Beam Contributor",
           "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "subq-savant-1.4-free",
+          "name": "SubQ Savant 1.4 Free",
+          "reason": "modelo gratuito — não consome franquia"
         }
       ],
       "general": [
@@ -1400,6 +1405,11 @@
         {
           "id": "beam-contributor",
           "name": "Beam Contributor",
+          "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "subq-savant-1.4-free",
+          "name": "SubQ Savant 1.4 Free",
           "reason": "modelo gratuito — não consome franquia"
         }
       ]
@@ -1480,6 +1490,11 @@
           "id": "beam-contributor",
           "name": "Beam Contributor",
           "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "subq-savant-1.4-free",
+          "name": "SubQ Savant 1.4 Free",
+          "reason": "modelo gratuito — não consome franquia"
         }
       ],
       "general": [
@@ -1556,6 +1571,11 @@
         {
           "id": "beam-contributor",
           "name": "Beam Contributor",
+          "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "subq-savant-1.4-free",
+          "name": "SubQ Savant 1.4 Free",
           "reason": "modelo gratuito — não consome franquia"
         }
       ]

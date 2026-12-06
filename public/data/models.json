@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:25:10.383Z",
+  "generated_at": "2026-12-06T15:27:35.211Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
@@ -930,6 +930,27 @@
       "training": false,
       "limited_regions": false,
       "free": false,
+      "has_pricing_complexity": false
+    },
+    {
+      "id": "subq-savant-1.4-free",
+      "name": "SubQ Savant 1.4 Free",
+      "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+      "family": "subq-savant",
+      "open_weights": false,
+      "context": 4194304,
+      "max_output": 4194304,
+      "prices": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0,
+        "cache_write": null
+      },
+      "price_overrides": [],
+      "monthly_usage": null,
+      "training": false,
+      "limited_regions": false,
+      "free": true,
       "has_pricing_complexity": false
     }
   ]
