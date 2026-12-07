@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:27:35.211Z",
+  "generated_at": "2026-12-07T18:52:38.001Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
@@ -268,54 +268,6 @@
       "limited_regions": false,
       "free": false,
       "has_pricing_complexity": true
-    },
-    {
-      "id": "hy3",
-      "name": "Hy3",
-      "description": "Tencent Hy reasoning model for coding, instruction following, and agent tasks",
-      "family": "hy",
-      "open_weights": true,
-      "context": 256000,
-      "max_output": 128000,
-      "prices": {
-        "input": 0.14,
-        "output": 0.58,
-        "cache_read": 0.035,
-        "cache_write": null
-      },
-      "price_overrides": [],
-      "monthly_usage": {
-        "go": 60,
-        "go_plus": 240
-      },
-      "training": false,
-      "limited_regions": false,
-      "free": false,
-      "has_pricing_complexity": false
-    },
-    {
-      "id": "hy4-preview",
-      "name": "Hy4 preview",
-      "description": "A next-generation productivity model with significantly enhanced Agent and complex task execution capabilities.",
-      "family": "hy",
-      "open_weights": true,
-      "context": 1048576,
-      "max_output": 65536,
-      "prices": {
-        "input": 0.834,
-        "output": 2.501,
-        "cache_read": 0.042,
-        "cache_write": null
-      },
-      "price_overrides": [],
-      "monthly_usage": {
-        "go": 30,
-        "go_plus": 120
-      },
-      "training": false,
-      "limited_regions": false,
-      "free": false,
-      "has_pricing_complexity": false
     },
     {
       "id": "kimi-k3",
@@ -680,8 +632,8 @@
       },
       "price_overrides": [],
       "monthly_usage": {
-        "go": 15,
-        "go_plus": 60
+        "go": 60,
+        "go_plus": 180
       },
       "training": false,
       "limited_regions": false,

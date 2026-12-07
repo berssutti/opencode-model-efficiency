@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:27:35.211Z",
+  "generated_at": "2026-12-07T18:52:38.001Z",
   "intelligence_index_version": "5",
   "models": [
     {
@@ -140,20 +140,6 @@
         "input": 0.1,
         "output": 0.5,
         "cache_read": 0.01
-      }
-    },
-    {
-      "opencode_id": "hy3",
-      "slug": "hy3",
-      "name": "Hy3",
-      "creator": "Tencent",
-      "intelligence_index": null,
-      "engineering_index": null,
-      "cost_per_task": null,
-      "prices": {
-        "input": 0.14,
-        "output": 0.58,
-        "cache_read": 0.035
       }
     },
     {
