@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:52:38.001Z",
+  "generated_at": "2026-12-08T17:56:03.169Z",
   "intelligence_index_version": "5",
   "models": [
     {
@@ -341,7 +341,7 @@
     {
       "opencode_id": "minimax-m4",
       "slug": "minimax-m4",
-      "name": "MiniMax-M4",
+      "name": "MiniMax-M4 (Max)",
       "creator": "MiniMax",
       "intelligence_index": 47,
       "engineering_index": 51,
