@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:56:03.169Z",
+  "generated_at": "2026-12-09T20:19:36.627Z",
   "intelligence_index_version": "5",
   "plans": {
     "go": {
@@ -1319,6 +1319,11 @@
           "id": "subq-savant-1.4-free",
           "name": "SubQ Savant 1.4 Free",
           "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
+          "reason": "modelo gratuito — não consome franquia"
         }
       ],
       "general": [
@@ -1390,6 +1395,11 @@
         {
           "id": "subq-savant-1.4-free",
           "name": "SubQ Savant 1.4 Free",
+          "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
           "reason": "modelo gratuito — não consome franquia"
         }
       ]
@@ -1465,6 +1475,11 @@
           "id": "subq-savant-1.4-free",
           "name": "SubQ Savant 1.4 Free",
           "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
+          "reason": "modelo gratuito — não consome franquia"
         }
       ],
       "general": [
@@ -1536,6 +1551,11 @@
         {
           "id": "subq-savant-1.4-free",
           "name": "SubQ Savant 1.4 Free",
+          "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "muse-ember-1.1-free",
+          "name": "Muse Ember 1.1 Free",
           "reason": "modelo gratuito — não consome franquia"
         }
       ]

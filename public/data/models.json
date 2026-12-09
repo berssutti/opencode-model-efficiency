@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:56:03.169Z",
+  "generated_at": "2026-12-09T20:19:36.627Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
@@ -901,7 +901,28 @@
       "price_overrides": [],
       "monthly_usage": null,
       "training": false,
-      "limited_regions": false,
+      "limited_regions": true,
+      "free": true,
+      "has_pricing_complexity": false
+    },
+    {
+      "id": "muse-ember-1.1-free",
+      "name": "Muse Ember 1.1 Free",
+      "description": "Muse Ember 1.1 is Meta's efficient reasoning model for agent work, free for a limited time",
+      "family": "muse-ember-free",
+      "open_weights": false,
+      "context": 1048576,
+      "max_output": 270000,
+      "prices": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0,
+        "cache_write": null
+      },
+      "price_overrides": [],
+      "monthly_usage": null,
+      "training": false,
+      "limited_regions": true,
       "free": true,
       "has_pricing_complexity": false
     }
