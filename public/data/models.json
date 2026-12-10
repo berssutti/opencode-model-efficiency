@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T20:19:36.627Z",
+  "generated_at": "2026-12-10T22:13:58.044Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
@@ -619,7 +619,7 @@
     {
       "id": "step-5",
       "name": "Step 5",
-      "description": "StepFun's flagship model for coding and professional knowledge work, with native text, image, and video input and a 1M-token context window",
+      "description": "StepFun's flagship model for agentic work, coding and professional tasks, with native text, image and video input and a 1M-token context window",
       "family": "step",
       "open_weights": false,
       "context": 1000000,
