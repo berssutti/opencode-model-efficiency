@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:13:58.044Z",
+  "generated_at": "2026-12-11T23:06:19.553Z",
   "intelligence_index_version": "5",
   "models": [
     {
@@ -51,7 +51,7 @@
       "creator": "SpaceXAI",
       "intelligence_index": 35,
       "engineering_index": 42,
-      "cost_per_task": 7.77,
+      "cost_per_task": 12.43,
       "prices": {
         "input": 2,
         "output": 6,
@@ -107,7 +107,7 @@
       "creator": "OpenAI",
       "intelligence_index": 24,
       "engineering_index": 29,
-      "cost_per_task": 0.33,
+      "cost_per_task": 0.34,
       "prices": {
         "input": 0.2,
         "output": 1.2,
@@ -121,7 +121,7 @@
       "creator": "OpenAI",
       "intelligence_index": 28,
       "engineering_index": 33,
-      "cost_per_task": 0.15,
+      "cost_per_task": 0.2,
       "prices": {
         "input": 0.1,
         "output": 0.5,
@@ -135,7 +135,7 @@
       "creator": "Anthropic",
       "intelligence_index": 37,
       "engineering_index": 43,
-      "cost_per_task": 0.41,
+      "cost_per_task": 1.87,
       "prices": {
         "input": 0.1,
         "output": 0.5,

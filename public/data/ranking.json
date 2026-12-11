@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:13:58.044Z",
+  "generated_at": "2026-12-11T23:06:19.553Z",
   "intelligence_index_version": "5",
   "plans": {
     "go": {
@@ -63,14 +63,14 @@
         {
           "id": "gpt-6-luna",
           "name": "GPT-6 Luna",
-          "score": 18.7,
-          "raw_score": 3300,
+          "score": 14,
+          "raw_score": 2475,
           "index": 33,
-          "cost_per_task_aa": 0.15,
-          "cost_per_task_opencode": 0.15,
+          "cost_per_task_aa": 0.2,
+          "cost_per_task_opencode": 0.2,
           "adjustment_factor": 1,
           "monthly_limit": 15,
-          "franchise_pct_per_task": 0.01,
+          "franchise_pct_per_task": 0.01333333,
           "training": false,
           "limited_regions": false
         },
@@ -131,20 +131,6 @@
           "limited_regions": false
         },
         {
-          "id": "claude-haiku-5-5",
-          "name": "Claude Haiku 5.5",
-          "score": 8.9,
-          "raw_score": 1573.1707,
-          "index": 43,
-          "cost_per_task_aa": 0.41,
-          "cost_per_task_opencode": 0.41,
-          "adjustment_factor": 1,
-          "monthly_limit": 15,
-          "franchise_pct_per_task": 0.02733333,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "glm-5.3",
           "name": "GLM-5.3",
           "score": 8.6,
@@ -175,14 +161,14 @@
         {
           "id": "gpt-5.6-luna",
           "name": "GPT-5.6 Luna",
-          "score": 7.5,
-          "raw_score": 1318.1818,
+          "score": 7.2,
+          "raw_score": 1279.4118,
           "index": 29,
-          "cost_per_task_aa": 0.33,
-          "cost_per_task_opencode": 0.33,
+          "cost_per_task_aa": 0.34,
+          "cost_per_task_opencode": 0.34,
           "adjustment_factor": 1,
           "monthly_limit": 15,
-          "franchise_pct_per_task": 0.022,
+          "franchise_pct_per_task": 0.02266667,
           "training": false,
           "limited_regions": false
         },
@@ -243,6 +229,20 @@
           "limited_regions": false
         },
         {
+          "id": "claude-haiku-5-5",
+          "name": "Claude Haiku 5.5",
+          "score": 2,
+          "raw_score": 344.9198,
+          "index": 43,
+          "cost_per_task_aa": 1.87,
+          "cost_per_task_opencode": 1.87,
+          "adjustment_factor": 1,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.12466667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "qwen4-max",
           "name": "Qwen4 Max",
           "score": 1.3,
@@ -285,20 +285,6 @@
           "limited_regions": false
         },
         {
-          "id": "grok-4.7",
-          "name": "Grok 4.7",
-          "score": 0.5,
-          "raw_score": 81.0811,
-          "index": 42,
-          "cost_per_task_aa": 7.77,
-          "cost_per_task_opencode": 7.77,
-          "adjustment_factor": 1,
-          "monthly_limit": 15,
-          "franchise_pct_per_task": 0.518,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "qwen3.8-max",
           "name": "Qwen3.8 Max",
           "score": 0.3,
@@ -309,6 +295,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.66866667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "grok-4.7",
+          "name": "Grok 4.7",
+          "score": 0.3,
+          "raw_score": 50.6838,
+          "index": 42,
+          "cost_per_task_aa": 12.43,
+          "cost_per_task_opencode": 12.43,
+          "adjustment_factor": 1,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.82866667,
           "training": false,
           "limited_regions": false
         }
@@ -373,14 +373,14 @@
         {
           "id": "gpt-6-luna",
           "name": "GPT-6 Luna",
-          "score": 18.8,
-          "raw_score": 2800,
+          "score": 14.1,
+          "raw_score": 2100,
           "index": 28,
-          "cost_per_task_aa": 0.15,
-          "cost_per_task_opencode": 0.15,
+          "cost_per_task_aa": 0.2,
+          "cost_per_task_opencode": 0.2,
           "adjustment_factor": 1,
           "monthly_limit": 15,
-          "franchise_pct_per_task": 0.01,
+          "franchise_pct_per_task": 0.01333333,
           "training": false,
           "limited_regions": false
         },
@@ -441,20 +441,6 @@
           "limited_regions": false
         },
         {
-          "id": "claude-haiku-5-5",
-          "name": "Claude Haiku 5.5",
-          "score": 9.1,
-          "raw_score": 1353.6585,
-          "index": 37,
-          "cost_per_task_aa": 0.41,
-          "cost_per_task_opencode": 0.41,
-          "adjustment_factor": 1,
-          "monthly_limit": 15,
-          "franchise_pct_per_task": 0.02733333,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "glm-5.3",
           "name": "GLM-5.3",
           "score": 8.6,
@@ -485,14 +471,14 @@
         {
           "id": "gpt-5.6-luna",
           "name": "GPT-5.6 Luna",
-          "score": 7.3,
-          "raw_score": 1090.9091,
+          "score": 7.1,
+          "raw_score": 1058.8235,
           "index": 24,
-          "cost_per_task_aa": 0.33,
-          "cost_per_task_opencode": 0.33,
+          "cost_per_task_aa": 0.34,
+          "cost_per_task_opencode": 0.34,
           "adjustment_factor": 1,
           "monthly_limit": 15,
-          "franchise_pct_per_task": 0.022,
+          "franchise_pct_per_task": 0.02266667,
           "training": false,
           "limited_regions": false
         },
@@ -553,6 +539,20 @@
           "limited_regions": false
         },
         {
+          "id": "claude-haiku-5-5",
+          "name": "Claude Haiku 5.5",
+          "score": 2,
+          "raw_score": 296.7914,
+          "index": 37,
+          "cost_per_task_aa": 1.87,
+          "cost_per_task_opencode": 1.87,
+          "adjustment_factor": 1,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.12466667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "qwen4-max",
           "name": "Qwen4 Max",
           "score": 1.3,
@@ -595,20 +595,6 @@
           "limited_regions": false
         },
         {
-          "id": "grok-4.7",
-          "name": "Grok 4.7",
-          "score": 0.5,
-          "raw_score": 67.5676,
-          "index": 35,
-          "cost_per_task_aa": 7.77,
-          "cost_per_task_opencode": 7.77,
-          "adjustment_factor": 1,
-          "monthly_limit": 15,
-          "franchise_pct_per_task": 0.518,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "qwen3.8-max",
           "name": "Qwen3.8 Max",
           "score": 0.3,
@@ -619,6 +605,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.66866667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "grok-4.7",
+          "name": "Grok 4.7",
+          "score": 0.3,
+          "raw_score": 42.2365,
+          "index": 35,
+          "cost_per_task_aa": 12.43,
+          "cost_per_task_opencode": 12.43,
+          "adjustment_factor": 1,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.82866667,
           "training": false,
           "limited_regions": false
         }
@@ -669,20 +669,6 @@
           "limited_regions": false
         },
         {
-          "id": "gpt-6-luna",
-          "name": "GPT-6 Luna",
-          "score": 37.3,
-          "raw_score": 13200,
-          "index": 33,
-          "cost_per_task_aa": 0.15,
-          "cost_per_task_opencode": 0.15,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.0025,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "score": 29.9,
@@ -693,6 +679,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 180,
           "franchise_pct_per_task": 0.00322222,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "gpt-6-luna",
+          "name": "GPT-6 Luna",
+          "score": 28,
+          "raw_score": 9900,
+          "index": 33,
+          "cost_per_task_aa": 0.2,
+          "cost_per_task_opencode": 0.2,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.00333333,
           "training": false,
           "limited_regions": false
         },
@@ -725,20 +725,6 @@
           "limited_regions": false
         },
         {
-          "id": "claude-haiku-5-5",
-          "name": "Claude Haiku 5.5",
-          "score": 17.8,
-          "raw_score": 6292.6829,
-          "index": 43,
-          "cost_per_task_aa": 0.41,
-          "cost_per_task_opencode": 0.41,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.00683333,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "step-5",
           "name": "Step 5",
           "score": 16.5,
@@ -767,20 +753,6 @@
           "limited_regions": false
         },
         {
-          "id": "gpt-5.6-luna",
-          "name": "GPT-5.6 Luna",
-          "score": 14.9,
-          "raw_score": 5272.7273,
-          "index": 29,
-          "cost_per_task_aa": 0.33,
-          "cost_per_task_opencode": 0.33,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.0055,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "qwen3.8-flash",
           "name": "Qwen3.8 Flash",
           "score": 14.7,
@@ -791,6 +763,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 90,
           "franchise_pct_per_task": 0.00633333,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "gpt-5.6-luna",
+          "name": "GPT-5.6 Luna",
+          "score": 14.5,
+          "raw_score": 5117.6471,
+          "index": 29,
+          "cost_per_task_aa": 0.34,
+          "cost_per_task_opencode": 0.34,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.00566667,
           "training": false,
           "limited_regions": false
         },
@@ -865,6 +851,20 @@
           "limited_regions": false
         },
         {
+          "id": "claude-haiku-5-5",
+          "name": "Claude Haiku 5.5",
+          "score": 3.9,
+          "raw_score": 1379.6791,
+          "index": 43,
+          "cost_per_task_aa": 1.87,
+          "cost_per_task_opencode": 1.87,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.03116667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "qwen4-max",
           "name": "Qwen4 Max",
           "score": 2.6,
@@ -907,20 +907,6 @@
           "limited_regions": false
         },
         {
-          "id": "grok-4.7",
-          "name": "Grok 4.7",
-          "score": 0.9,
-          "raw_score": 324.3243,
-          "index": 42,
-          "cost_per_task_aa": 7.77,
-          "cost_per_task_opencode": 7.77,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.1295,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "qwen3.8-max",
           "name": "Qwen3.8 Max",
           "score": 0.7,
@@ -931,6 +917,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 60,
           "franchise_pct_per_task": 0.16716667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "grok-4.7",
+          "name": "Grok 4.7",
+          "score": 0.6,
+          "raw_score": 202.7353,
+          "index": 42,
+          "cost_per_task_aa": 12.43,
+          "cost_per_task_opencode": 12.43,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.20716667,
           "training": false,
           "limited_regions": false
         }
@@ -979,20 +979,6 @@
           "limited_regions": false
         },
         {
-          "id": "gpt-6-luna",
-          "name": "GPT-6 Luna",
-          "score": 37.7,
-          "raw_score": 11200,
-          "index": 28,
-          "cost_per_task_aa": 0.15,
-          "cost_per_task_opencode": 0.15,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.0025,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "score": 29.2,
@@ -1003,6 +989,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 180,
           "franchise_pct_per_task": 0.00322222,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "gpt-6-luna",
+          "name": "GPT-6 Luna",
+          "score": 28.3,
+          "raw_score": 8400,
+          "index": 28,
+          "cost_per_task_aa": 0.2,
+          "cost_per_task_opencode": 0.2,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.00333333,
           "training": false,
           "limited_regions": false
         },
@@ -1031,20 +1031,6 @@
           "adjustment_factor": 1.0069,
           "monthly_limit": 60,
           "franchise_pct_per_task": 0.00436343,
-          "training": false,
-          "limited_regions": false
-        },
-        {
-          "id": "claude-haiku-5-5",
-          "name": "Claude Haiku 5.5",
-          "score": 18.2,
-          "raw_score": 5414.6341,
-          "index": 37,
-          "cost_per_task_aa": 0.41,
-          "cost_per_task_opencode": 0.41,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.00683333,
           "training": false,
           "limited_regions": false
         },
@@ -1093,14 +1079,14 @@
         {
           "id": "gpt-5.6-luna",
           "name": "GPT-5.6 Luna",
-          "score": 14.7,
-          "raw_score": 4363.6364,
+          "score": 14.2,
+          "raw_score": 4235.2941,
           "index": 24,
-          "cost_per_task_aa": 0.33,
-          "cost_per_task_opencode": 0.33,
+          "cost_per_task_aa": 0.34,
+          "cost_per_task_opencode": 0.34,
           "adjustment_factor": 1,
           "monthly_limit": 60,
-          "franchise_pct_per_task": 0.0055,
+          "franchise_pct_per_task": 0.00566667,
           "training": false,
           "limited_regions": false
         },
@@ -1175,6 +1161,20 @@
           "limited_regions": false
         },
         {
+          "id": "claude-haiku-5-5",
+          "name": "Claude Haiku 5.5",
+          "score": 4,
+          "raw_score": 1187.1658,
+          "index": 37,
+          "cost_per_task_aa": 1.87,
+          "cost_per_task_opencode": 1.87,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.03116667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "qwen4-max",
           "name": "Qwen4 Max",
           "score": 2.7,
@@ -1217,20 +1217,6 @@
           "limited_regions": false
         },
         {
-          "id": "grok-4.7",
-          "name": "Grok 4.7",
-          "score": 0.9,
-          "raw_score": 270.2703,
-          "index": 35,
-          "cost_per_task_aa": 7.77,
-          "cost_per_task_opencode": 7.77,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.1295,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "qwen3.8-max",
           "name": "Qwen3.8 Max",
           "score": 0.7,
@@ -1241,6 +1227,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 60,
           "franchise_pct_per_task": 0.16716667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "grok-4.7",
+          "name": "Grok 4.7",
+          "score": 0.6,
+          "raw_score": 168.9461,
+          "index": 35,
+          "cost_per_task_aa": 12.43,
+          "cost_per_task_opencode": 12.43,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.20716667,
           "training": false,
           "limited_regions": false
         }
