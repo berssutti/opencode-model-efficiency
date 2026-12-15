@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:08:40.676Z",
+  "generated_at": "2026-12-15T01:06:03.186Z",
   "intelligence_index_version": "5",
   "plans": {
     "go": {
@@ -15,7 +15,7 @@
           "adjustment_factor": 0.0625,
           "monthly_limit": 60,
           "franchise_pct_per_task": 0.00248958,
-          "training": true,
+          "training": false,
           "limited_regions": true
         },
         {
@@ -34,7 +34,7 @@
         },
         {
           "id": "deepseek-v4.1-flash",
-          "name": "DeepSeek V4.1 Flash 1017",
+          "name": "DeepSeek V4.1 Flash 1214",
           "score": 69.8,
           "raw_score": 12333.3333,
           "index": 37,
@@ -325,7 +325,7 @@
           "adjustment_factor": 0.0625,
           "monthly_limit": 60,
           "franchise_pct_per_task": 0.00248958,
-          "training": true,
+          "training": false,
           "limited_regions": true
         },
         {
@@ -344,7 +344,7 @@
         },
         {
           "id": "deepseek-v4.1-flash",
-          "name": "DeepSeek V4.1 Flash 1017",
+          "name": "DeepSeek V4.1 Flash 1214",
           "score": 71.8,
           "raw_score": 10666.6667,
           "index": 32,
@@ -637,7 +637,7 @@
           "adjustment_factor": 0.0625,
           "monthly_limit": 120,
           "franchise_pct_per_task": 0.00124479,
-          "training": true,
+          "training": false,
           "limited_regions": true
         },
         {
@@ -656,7 +656,7 @@
         },
         {
           "id": "deepseek-v4.1-flash",
-          "name": "DeepSeek V4.1 Flash 1017",
+          "name": "DeepSeek V4.1 Flash 1214",
           "score": 69.8,
           "raw_score": 24666.6667,
           "index": 37,
@@ -947,7 +947,7 @@
           "adjustment_factor": 0.0625,
           "monthly_limit": 120,
           "franchise_pct_per_task": 0.00124479,
-          "training": true,
+          "training": false,
           "limited_regions": true
         },
         {
@@ -966,7 +966,7 @@
         },
         {
           "id": "deepseek-v4.1-flash",
-          "name": "DeepSeek V4.1 Flash 1017",
+          "name": "DeepSeek V4.1 Flash 1214",
           "score": 71.8,
           "raw_score": 21333.3333,
           "index": 32,

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-13T21:08:40.676Z",
+  "generated_at": "2026-12-15T01:06:03.186Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
-      "name": "DeepSeek V4.1 Flash 1017",
-      "description": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
       "family": "deepseek-flash",
       "open_weights": true,
       "context": 1000000,
@@ -123,7 +123,7 @@
         "go": 60,
         "go_plus": 120
       },
-      "training": true,
+      "training": false,
       "limited_regions": true,
       "free": false,
       "has_pricing_complexity": false
@@ -147,7 +147,7 @@
         "go": 60,
         "go_plus": 120
       },
-      "training": true,
+      "training": false,
       "limited_regions": true,
       "free": false,
       "has_pricing_complexity": false
