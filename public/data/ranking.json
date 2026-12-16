@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:06:03.186Z",
+  "generated_at": "2026-12-16T02:05:23.561Z",
   "intelligence_index_version": "5",
   "plans": {
     "go": {
@@ -1324,6 +1324,11 @@
           "id": "muse-ember-1.1-free",
           "name": "Muse Ember 1.1 Free",
           "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "deepseek-v4.1-flash-fast",
+          "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "reason": "sem correspondência na Artificial Analysis"
         }
       ],
       "general": [
@@ -1401,6 +1406,11 @@
           "id": "muse-ember-1.1-free",
           "name": "Muse Ember 1.1 Free",
           "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "deepseek-v4.1-flash-fast",
+          "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "reason": "sem correspondência na Artificial Analysis"
         }
       ]
     },
@@ -1480,6 +1490,11 @@
           "id": "muse-ember-1.1-free",
           "name": "Muse Ember 1.1 Free",
           "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "deepseek-v4.1-flash-fast",
+          "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "reason": "sem correspondência na Artificial Analysis"
         }
       ],
       "general": [
@@ -1557,6 +1572,11 @@
           "id": "muse-ember-1.1-free",
           "name": "Muse Ember 1.1 Free",
           "reason": "modelo gratuito — não consome franquia"
+        },
+        {
+          "id": "deepseek-v4.1-flash-fast",
+          "name": "DeepSeek V4.1 Flash 1214 Fast",
+          "reason": "sem correspondência na Artificial Analysis"
         }
       ]
     }

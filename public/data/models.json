@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T01:06:03.186Z",
+  "generated_at": "2026-12-16T02:05:23.561Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
@@ -925,6 +925,30 @@
       "limited_regions": true,
       "free": true,
       "has_pricing_complexity": false
+    },
+    {
+      "id": "deepseek-v4.1-flash-fast",
+      "name": "DeepSeek V4.1 Flash 1214 Fast",
+      "description": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+      "family": "deepseek-flash",
+      "open_weights": true,
+      "context": 1000000,
+      "max_output": 384000,
+      "prices": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006,
+        "cache_write": null
+      },
+      "price_overrides": [],
+      "monthly_usage": {
+        "go": 20,
+        "go_plus": 80
+      },
+      "training": false,
+      "limited_regions": false,
+      "free": false,
+      "has_pricing_complexity": true
     }
   ]
 }
