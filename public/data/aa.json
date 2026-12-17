@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:54:34.298Z",
+  "generated_at": "2026-12-17T12:41:22.651Z",
   "intelligence_index_version": "5",
   "models": [
     {
@@ -34,7 +34,7 @@
       "opencode_id": "glm-5.3",
       "slug": "glm-5-3",
       "name": "GLM-5.3 (Max)",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": 32,
       "engineering_index": 38,
       "cost_per_task": 5.01,
@@ -62,7 +62,7 @@
       "opencode_id": "glm-5.3-flash",
       "slug": "glm-5-3-flash",
       "name": "GLM-5.3-Flash (Max)",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": 28,
       "engineering_index": 34,
       "cost_per_task": 0.58,
@@ -300,7 +300,7 @@
       "opencode_id": "glm-5.4",
       "slug": "glm-5-4",
       "name": "GLM-5.4 (Max)",
-      "creator": "Z AI",
+      "creator": "Z.ai",
       "intelligence_index": 42,
       "engineering_index": 48,
       "cost_per_task": 5.08,
