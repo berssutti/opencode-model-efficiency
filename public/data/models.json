@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:41:22.651Z",
+  "generated_at": "2026-12-18T12:17:58.212Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
@@ -457,7 +457,7 @@
       "description": "Stealth model, free for a limited time",
       "family": null,
       "open_weights": false,
-      "context": 262144,
+      "context": 1048576,
       "max_output": 131072,
       "prices": {
         "input": 0,
