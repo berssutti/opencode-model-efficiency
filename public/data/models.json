@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:17:58.212Z",
+  "generated_at": "2026-12-19T11:43:43.113Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
@@ -926,6 +926,30 @@
       },
       "training": false,
       "limited_regions": false,
+      "free": false,
+      "has_pricing_complexity": false
+    },
+    {
+      "id": "jev-1.16",
+      "name": "Jev 1.16",
+      "description": "System One model for fast, typed probabilistic decisions over text or structured state",
+      "family": "jev",
+      "open_weights": false,
+      "context": 64000,
+      "max_output": null,
+      "prices": {
+        "input": 0.021,
+        "output": 0,
+        "cache_read": 0,
+        "cache_write": null
+      },
+      "price_overrides": [],
+      "monthly_usage": {
+        "go": 10,
+        "go_plus": 40
+      },
+      "training": false,
+      "limited_regions": true,
       "free": false,
       "has_pricing_complexity": false
     }
