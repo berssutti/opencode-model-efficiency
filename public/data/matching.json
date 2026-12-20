@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-20T11:51:11.872Z",
-  "source": "saved_matches",
-  "candidates_checked": 24,
+  "generated_at": "2026-12-20T14:52:25.476Z",
+  "source": "api",
+  "candidates_checked": 812,
   "models": [
     {
       "opencode_id": "deepseek-v4.1-flash",
-      "status": "version_mismatch",
+      "status": "matched",
       "candidates": [
-        "deepseek-v4-1-flash-1017"
+        "deepseek-v4-1-flash"
       ],
+      "via": "name",
       "opencode_name": "DeepSeek V4.1 Flash 1214",
-      "accepted": false,
-      "previous_aa": {
-        "slug": "deepseek-v4-1-flash-1017",
-        "name": "DeepSeek V4.1 Flash 1017 (Max)"
-      }
+      "accepted": true,
+      "aa_name": "DeepSeek V4.1 Flash 1214 (Max)",
+      "slug": "deepseek-v4-1-flash"
     },
     {
       "opencode_id": "deepseek-v4-pro",
       "status": "version_mismatch",
       "candidates": [
-        "deepseek-v4-pro"
+        "deepseek-v4-pro",
+        "deepseek-v4-pro-0424",
+        "deepseek-v4-pro-0424-high",
+        "deepseek-v4-pro-0424-non-reasoning",
+        "deepseek-v4-pro-high",
+        "deepseek-v4-pro-non-reasoning"
       ],
       "opencode_name": "DeepSeek V4 Pro",
-      "accepted": false,
-      "previous_aa": {
-        "slug": "deepseek-v4-pro",
-        "name": "DeepSeek V4 Pro 0813 (Max)"
-      }
+      "accepted": false
     },
     {
       "opencode_id": "glm-5.3",
@@ -192,16 +192,20 @@
     },
     {
       "opencode_id": "qwen3.8-max",
-      "status": "version_mismatch",
+      "status": "missing_metrics",
       "candidates": [
-        "qwen3-8-max"
+        "qwen3-8-max-0803"
       ],
+      "via": "name",
       "opencode_name": "Qwen3.8 Max",
-      "accepted": false,
-      "previous_aa": {
-        "slug": "qwen3-8-max",
-        "name": "Qwen3.8 Max (0902)"
-      }
+      "accepted": true,
+      "aa_name": "Qwen3.8 Max",
+      "slug": "qwen3-8-max-0803",
+      "missing_metrics": [
+        "intelligence_index",
+        "engineering_index",
+        "cost_per_task"
+      ]
     },
     {
       "opencode_id": "qwen3.8-flash",
@@ -210,11 +214,7 @@
         "qwen3-8-flash-next"
       ],
       "opencode_name": "Qwen3.8 Flash",
-      "accepted": false,
-      "previous_aa": {
-        "slug": "qwen3-8-flash-next",
-        "name": "Qwen3.8-Flash-Next"
-      }
+      "accepted": false
     },
     {
       "opencode_id": "qwen3.7-plus",
