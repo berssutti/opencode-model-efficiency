@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:43:43.113Z",
+  "generated_at": "2026-12-20T11:51:11.872Z",
   "intelligence_index_version": "5.1",
   "plans": {
     "go": {
@@ -870,6 +870,16 @@
           "id": "jev-1.16",
           "name": "Jev 1.16",
           "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "glm-5.3-fast",
+          "name": "GLM-5.3 Fast",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "kimi-k3.1-pro-fast",
+          "name": "Kimi K3.1 Pro Fast",
+          "reason": "sem correspondência na Artificial Analysis"
         }
       ],
       "general": [
@@ -996,6 +1006,16 @@
         {
           "id": "jev-1.16",
           "name": "Jev 1.16",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "glm-5.3-fast",
+          "name": "GLM-5.3 Fast",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "kimi-k3.1-pro-fast",
+          "name": "Kimi K3.1 Pro Fast",
           "reason": "sem correspondência na Artificial Analysis"
         }
       ]
@@ -1126,6 +1146,16 @@
           "id": "jev-1.16",
           "name": "Jev 1.16",
           "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "glm-5.3-fast",
+          "name": "GLM-5.3 Fast",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "kimi-k3.1-pro-fast",
+          "name": "Kimi K3.1 Pro Fast",
+          "reason": "sem correspondência na Artificial Analysis"
         }
       ],
       "general": [
@@ -1252,6 +1282,16 @@
         {
           "id": "jev-1.16",
           "name": "Jev 1.16",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "glm-5.3-fast",
+          "name": "GLM-5.3 Fast",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
+          "id": "kimi-k3.1-pro-fast",
+          "name": "Kimi K3.1 Pro Fast",
           "reason": "sem correspondência na Artificial Analysis"
         }
       ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T11:43:43.113Z",
+  "generated_at": "2026-12-20T11:51:11.872Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
@@ -952,6 +952,54 @@
       "limited_regions": true,
       "free": false,
       "has_pricing_complexity": false
+    },
+    {
+      "id": "glm-5.3-fast",
+      "name": "GLM-5.3 Fast",
+      "description": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
+      "family": "glm",
+      "open_weights": true,
+      "context": 1000000,
+      "max_output": 131072,
+      "prices": {
+        "input": 2.8,
+        "output": 8.8,
+        "cache_read": 0.52,
+        "cache_write": null
+      },
+      "price_overrides": [],
+      "monthly_usage": {
+        "go": 20,
+        "go_plus": 80
+      },
+      "training": false,
+      "limited_regions": false,
+      "free": false,
+      "has_pricing_complexity": false
+    },
+    {
+      "id": "kimi-k3.1-pro-fast",
+      "name": "Kimi K3.1 Pro Fast",
+      "description": "Multimodal Kimi model with a 1M-token context window and always-on reasoning, for coding, 3D creation and financial research",
+      "family": "kimi-pro",
+      "open_weights": true,
+      "context": 1048576,
+      "max_output": 1048576,
+      "prices": {
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.4,
+        "cache_write": 4
+      },
+      "price_overrides": [],
+      "monthly_usage": {
+        "go": 20,
+        "go_plus": 80
+      },
+      "training": false,
+      "limited_regions": false,
+      "free": false,
+      "has_pricing_complexity": true
     }
   ]
 }
