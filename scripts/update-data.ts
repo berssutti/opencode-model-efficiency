@@ -2,6 +2,7 @@ import { mkdir, readFile, rename, writeFile } from 'node:fs/promises'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { buildRanking } from '../src/lib/ranking'
+import { matchAaModels, type MappingsFile, type RawAaModel } from './matching'
 import type {
   AAModel,
   AAFile,
@@ -53,50 +54,13 @@ interface RawOpenCodeModel {
   }
 }
 
-interface RawAaModel {
-  slug: string
-  name: string
-  model_creator?: { name?: string | null } | null
-  evaluations?: Record<string, number | null>
-  artificial_analysis_intelligence_index_cost?: {
-    cost_per_task?: { total_cost?: number | null }
-  }
-  pricing?: {
-    price_1m_input_tokens?: number | null
-    price_1m_output_tokens?: number | null
-    price_1m_cache_hit_tokens?: number | null
-  }
-}
-
 interface RawAaResponse {
   intelligence_index_version?: number | string | null
   pagination?: { page?: number; has_more?: boolean }
   data?: RawAaModel[]
 }
 
-interface MappingsFile {
-  models: Record<string, string[]>
-}
-
-interface Match {
-  aa: RawAaModel
-  via: string
-}
-
 /* ---------- Helpers ---------- */
-
-function normalizeSlug(value: string): string {
-  return value
-    .toLowerCase()
-    .normalize('NFD')
-    .replace(/[\u0300-\u036f]/g, '')
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '')
-}
-
-function normalizeName(value: string): string {
-  return normalizeSlug(value.replace(/\([^)]*\)/g, ' '))
-}
 
 async function fetchJson(
   url: string,
@@ -136,11 +100,12 @@ async function writeJson(fileName: string, value: unknown): Promise<void> {
   await rename(temp, target)
 }
 
-async function readPreviousMeta(): Promise<MetaFile | null> {
+async function readPrevious<T>(file: string): Promise<T | null> {
   try {
-    return JSON.parse(await readFile(path.join(DATA_DIR, 'meta.json'), 'utf8')) as MetaFile
-  } catch {
-    return null
+    return JSON.parse(await readFile(path.join(DATA_DIR, file), 'utf8')) as T
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return null
+    throw error
   }
 }
 
@@ -221,64 +186,6 @@ function toModel(raw: RawOpenCodeModel): OpenCodeModel {
   }
 }
 
-/* ---------- Correspondência com a Artificial Analysis ---------- */
-
-function hasIntelligenceIndex(aa: RawAaModel): boolean {
-  return aa.evaluations?.artificial_analysis_intelligence_index != null
-}
-
-function matchAaModels(
-  models: OpenCodeModel[],
-  aaModels: RawAaModel[],
-  mappings: MappingsFile,
-): Map<string, Match> {
-  const bySlug = new Map<string, RawAaModel>()
-  const byName = new Map<string, RawAaModel[]>()
-
-  for (const aa of aaModels) {
-    const slugKey = normalizeSlug(aa.slug)
-    if (!bySlug.has(slugKey)) bySlug.set(slugKey, aa)
-
-    const nameKey = normalizeName(aa.name)
-    const list = byName.get(nameKey)
-    if (list) list.push(aa)
-    else byName.set(nameKey, [aa])
-  }
-
-  const result = new Map<string, Match>()
-
-  for (const model of models) {
-    let found: Match | null = null
-
-    // 1) Mapeamentos explícitos são autoritativos: o primeiro slug existente vence.
-    //    Isso evita casar com variantes antigas/sem índice da mesma família.
-    for (const candidate of mappings.models[model.id] ?? []) {
-      const aa = bySlug.get(normalizeSlug(candidate))
-      if (aa) {
-        found = { aa, via: candidate }
-        break
-      }
-    }
-
-    // 2) Sem mapeamento: tenta id e nome, preferindo variantes com índice avaliado.
-    if (!found) {
-      const direct = bySlug.get(normalizeSlug(model.id))
-      const named = byName.get(normalizeName(model.name)) ?? []
-      const pool = new Map<string, RawAaModel>()
-      if (direct) pool.set(direct.slug, direct)
-      for (const aa of named) pool.set(aa.slug, aa)
-
-      const candidates = [...pool.values()]
-      const chosen = candidates.find(hasIntelligenceIndex) ?? candidates[0]
-      if (chosen) found = { aa: chosen, via: model.id }
-    }
-
-    if (found) result.set(model.id, found)
-  }
-
-  return result
-}
-
 /* ---------- Estruturas vazias (bootstrap sem chave da AA) ---------- */
 
 function emptyRanking(generatedAt: string): RankingFile {
@@ -298,11 +205,7 @@ function emptyRanking(generatedAt: string): RankingFile {
 
 /* ---------- Main ---------- */
 
-async function main(): Promise<void> {
-  const skipAa = process.argv.includes('--skip-aa')
-  const force = process.argv.includes('--force')
-  const generatedAt = new Date().toISOString()
-
+async function fetchModels() {
   console.log('→ Buscando catálogo do OpenCode Go…')
   const opencodeRaw = (await fetchJson(OPENCODE_URL)) as { data?: RawOpenCodeModel[] }
   const models = (opencodeRaw.data ?? []).map(toModel)
@@ -317,25 +220,11 @@ async function main(): Promise<void> {
     )
   }
 
-  await mkdir(DATA_DIR, { recursive: true })
   console.log(`  ${models.length} modelos no catálogo.`)
+  return models
+}
 
-  if (skipAa) {
-    await writeJson('models.json', { generated_at: generatedAt, models } satisfies ModelsFile)
-    if (!(await fileExists(path.join(DATA_DIR, 'aa.json')))) {
-      await writeJson('aa.json', {
-        generated_at: generatedAt,
-        intelligence_index_version: null,
-        models: [],
-      } satisfies AAFile)
-    }
-    if (!(await fileExists(path.join(DATA_DIR, 'ranking.json')))) {
-      await writeJson('ranking.json', emptyRanking(generatedAt))
-    }
-    console.log('  --skip-aa: ranking e dados da AA não foram atualizados.')
-    return
-  }
-
+async function fetchAa() {
   const apiKey = process.env.AA_API_KEY
   if (!apiKey) {
     throw new Error(
@@ -375,18 +264,73 @@ async function main(): Promise<void> {
     )
   }
   console.log(`  ${aaModels.length} modelos na AA.`)
+  return { aaModels, intelligenceIndexVersion }
+}
+
+async function main(): Promise<void> {
+  const skipAa = process.argv.includes('--skip-aa')
+  const revalidate = process.argv.includes('--revalidate')
+  const force = process.argv.includes('--force')
+  const [previousModels, previousAa, previousMeta] = await Promise.all([
+    readPrevious<ModelsFile>('models.json'),
+    readPrevious<AAFile>('aa.json'),
+    readPrevious<MetaFile>('meta.json'),
+  ])
+  await mkdir(DATA_DIR, { recursive: true })
+  let generatedAt = new Date().toISOString()
+  let models: OpenCodeModel[]
+  let aaModels: RawAaModel[]
+  let intelligenceIndexVersion: string | null
+  if (revalidate) {
+    if (skipAa || !previousModels || !previousAa?.models.length ||
+        previousModels.generated_at !== previousAa.generated_at) {
+      throw new Error('--revalidate requer modelos e dados da AA da mesma coleta, sem --skip-aa.')
+    }
+    generatedAt = previousAa.generated_at
+    models = previousModels.models
+    intelligenceIndexVersion = previousAa.intelligence_index_version
+    // Apenas os registros salvos estão disponíveis. Não simular uma coleta completa.
+    aaModels = previousAa.models
+  } else {
+    models = await fetchModels()
+    if (skipAa) {
+      await writeJson('models.json', { generated_at: generatedAt, models } satisfies ModelsFile)
+      if (!previousAa) {
+        await writeJson('aa.json', {
+          generated_at: generatedAt,
+          intelligence_index_version: null,
+          models: [],
+        } satisfies AAFile)
+      }
+      if (!(await fileExists(path.join(DATA_DIR, 'ranking.json')))) {
+        await writeJson('ranking.json', emptyRanking(generatedAt))
+      }
+      console.log('  --skip-aa: ranking e dados da AA não foram atualizados.')
+      return
+    }
+    const catalog = await fetchAa()
+    aaModels = catalog.aaModels
+    intelligenceIndexVersion = catalog.intelligenceIndexVersion
+  }
 
   const mappings = JSON.parse(await readFile(MAPPINGS_PATH, 'utf8')) as MappingsFile
   const matches = matchAaModels(models, aaModels, mappings)
 
+  const oldNames = new Map(previousModels?.models.map((model) => [model.id, model.name]))
+  const oldAa = new Map(previousAa?.models.map((aa) => [aa.opencode_id, aa]))
   const aaById = new Map<string, AAModel>()
-  for (const model of models) {
-    const match = matches.get(model.id)
-    if (!match) continue
-
-    const { aa } = match
-    aaById.set(model.id, {
-      opencode_id: model.id,
+  for (const { aa, opencode_id } of matches) {
+    if (!aa) continue
+    if (revalidate) {
+      const saved = oldAa.get(opencode_id)
+      if (!saved || saved.slug !== aa.slug || saved.name !== aa.name) {
+        throw new Error(`Novo vínculo para ${opencode_id} exige coleta completa.`)
+      }
+      aaById.set(opencode_id, saved)
+      continue
+    }
+    aaById.set(opencode_id, {
+      opencode_id,
       slug: aa.slug,
       name: aa.name,
       creator: aa.model_creator?.name ?? null,
@@ -403,11 +347,28 @@ async function main(): Promise<void> {
     })
   }
 
-  const unmatched = models.filter((model) => !matches.has(model.id))
-  if (unmatched.length > 0) {
-    console.warn(`  ${unmatched.length} modelos sem correspondência na AA:`)
-    for (const model of unmatched) console.warn(`    - ${model.id} (${model.name})`)
-  }
+  const audit = matches.map(({ aa, ...decision }, i) => {
+    const { id, name } = models[i]
+    const saved = aaById.get(id)
+    const previousName = oldNames.get(id)
+    const previous = oldAa.get(id)
+    const renamed = previousName && previousName !== name
+    const changed = previous && (previous.slug !== aa?.slug || previous.name !== aa?.name)
+    const missing = saved ? (['intelligence_index', 'engineering_index', 'cost_per_task'] as const)
+      .filter((key) => saved[key] === null || (key === 'cost_per_task' && saved[key] <= 0)) : []
+    const status = missing.length ? 'missing_metrics' : decision.status
+    if (!saved || renamed || changed) {
+      console.warn(`  ${id}: ${status}${renamed ? ` (${previousName} → ${name})` : ''}` +
+        (changed ? ` [${previous.name} → ${aa?.name ?? 'sem vínculo'}]` : ''))
+    }
+    return {
+      ...decision, opencode_name: name, status, accepted: Boolean(saved),
+      aa_name: aa?.name, slug: aa?.slug,
+      missing_metrics: missing.length ? missing : undefined,
+      previous_name: renamed ? previousName : undefined,
+      previous_aa: changed ? { slug: previous.slug, name: previous.name } : undefined,
+    }
+  })
 
   const ranking: RankingFile = {
     generated_at: generatedAt,
@@ -440,14 +401,13 @@ async function main(): Promise<void> {
       matched: aaById.size,
       ranked_coding: ranking.plans.go.coding.length,
       ranked_general: ranking.plans.go.general.length,
-      aa_models: aaModels.length,
-      unmatched: unmatched.length,
+      aa_models: revalidate ? previousMeta?.counts.aa_models : aaModels.length,
+      unmatched: models.length - aaById.size,
     },
   }
 
   // Guarda de qualidade: se os dados encolheram de forma suspeita em relação à
   // última execução, aborta sem gravar (provável mudança de schema ou API quebrada).
-  const previousMeta = await readPreviousMeta()
   if (!force && previousMeta) {
     const previousRanked = previousMeta.counts?.ranked_general ?? 0
     const previousMatched = previousMeta.counts?.matched ?? 0
@@ -462,7 +422,7 @@ async function main(): Promise<void> {
     if (previousMatched >= 10 && aaById.size < previousMatched / 2) {
       problems.push(`correspondências com a AA caíram de ${previousMatched} para ${aaById.size}`)
     }
-    if (previousAaModels >= 100 && aaModels.length < previousAaModels / 2) {
+    if (!revalidate && previousAaModels >= 100 && aaModels.length < previousAaModels / 2) {
       problems.push(`catálogo da AA caiu de ${previousAaModels} para ${aaModels.length} modelos`)
     }
     if (previousRanked >= 3 && meta.counts.ranked_coding === 0) {
@@ -484,6 +444,12 @@ async function main(): Promise<void> {
     models: [...aaById.values()],
   } satisfies AAFile)
   await writeJson('ranking.json', ranking)
+  await writeJson('matching.json', {
+    generated_at: generatedAt,
+    source: revalidate ? 'saved_matches' : 'api',
+    candidates_checked: aaModels.length,
+    models: audit,
+  })
   await writeJson('meta.json', meta)
 
   console.log('→ Ranking gerado:')

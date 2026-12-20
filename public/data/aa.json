@@ -3,34 +3,6 @@
   "intelligence_index_version": "5.1",
   "models": [
     {
-      "opencode_id": "deepseek-v4.1-flash",
-      "slug": "deepseek-v4-1-flash-1017",
-      "name": "DeepSeek V4.1 Flash 1017 (Max)",
-      "creator": "DeepSeek",
-      "intelligence_index": 31,
-      "engineering_index": 35,
-      "cost_per_task": 0.69,
-      "prices": {
-        "input": 0.3,
-        "output": 1.2,
-        "cache_read": 0.006
-      }
-    },
-    {
-      "opencode_id": "deepseek-v4-pro",
-      "slug": "deepseek-v4-pro",
-      "name": "DeepSeek V4 Pro 0813 (Max)",
-      "creator": "DeepSeek",
-      "intelligence_index": null,
-      "engineering_index": null,
-      "cost_per_task": null,
-      "prices": {
-        "input": 1.32,
-        "output": 3.96,
-        "cache_read": 0.044
-      }
-    },
-    {
       "opencode_id": "glm-5.3",
       "slug": "glm-5-3",
       "name": "GLM-5.3 (Max)",
@@ -182,34 +154,6 @@
         "input": 0.15,
         "output": 0.6,
         "cache_read": 0.015
-      }
-    },
-    {
-      "opencode_id": "qwen3.8-max",
-      "slug": "qwen3-8-max",
-      "name": "Qwen3.8 Max (0902)",
-      "creator": "Alibaba",
-      "intelligence_index": null,
-      "engineering_index": null,
-      "cost_per_task": null,
-      "prices": {
-        "input": 2,
-        "output": 6,
-        "cache_read": 0.25
-      }
-    },
-    {
-      "opencode_id": "qwen3.8-flash",
-      "slug": "qwen3-8-flash-next",
-      "name": "Qwen3.8-Flash-Next",
-      "creator": "Alibaba",
-      "intelligence_index": null,
-      "engineering_index": null,
-      "cost_per_task": null,
-      "prices": {
-        "input": 0.15,
-        "output": 0.47,
-        "cache_read": 0.016
       }
     },
     {

@@ -34,9 +34,11 @@ export default function Methodology() {
           </li>
         </ul>
         <p>
-          A junção entre catálogos é feita por uma tabela de correspondência mantida manualmente (
-          <code>mappings.json</code>), com fallback por nome normalizado. Modelos que não casam com
-          a Artificial Analysis ficam de fora do ranking e aparecem na lista de excluídos.
+          Comparamos nome, versão, revisão, variante e nível de esforço. As regras de{' '}
+          <code>mappings.json</code> permitem registrar nomes equivalentes e restringir os
+          candidatos. Quando não há uma correspondência única, o modelo fica fora do ranking.
+          Consulte o{' '}
+          <a href={`${import.meta.env.BASE_URL}data/matching.json`}>relatório de correspondências</a>.
         </p>
       </section>
 
@@ -149,13 +151,13 @@ tarefas/mês        = limite_mensal / custo`}</code>
             exige o tier pago da API.
           </li>
           <li>
-            A correspondência de modelos é manual (<code>mappings.json</code>). Modelos novos podem
-            ficar fora do ranking até ganharem um mapeamento e índices na AA.
+            Se uma fonte especifica uma revisão que a outra não identifica, o modelo pode ficar
+            de fora até que seja possível confirmar a versão.
           </li>
           <li>
-            A AA publica variantes de esforço (Max, High etc.) como entradas separadas. O mapeamento
-            escolhe explicitamente a variante principal de cada modelo; variantes sem índice não
-            são usadas como substitutas para não comparar configurações diferentes.
+            A AA publica níveis de esforço (Max, High etc.) como entradas separadas. Se faltar
+            um índice, a respectiva tabela fica sem aquele modelo. Nunca usamos a pontuação de
+            outra configuração para preencher essa lacuna.
           </li>
           <li>
             O selo <strong>treina dados</strong> reflete o campo <code>training</code> do catálogo

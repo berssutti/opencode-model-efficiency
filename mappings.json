@@ -1,39 +1,20 @@
 {
   "models": {
-    "deepseek-v4.1-flash": [
-      "deepseek-v4-1-flash-1017",
-      "deepseek-v4-1-flash-1017-high",
-      "deepseek-v4-1-flash"
-    ],
-    "deepseek-v4-pro": ["deepseek-v4-pro"],
-    "glm-5.3": ["glm-5-3"],
-    "glm-5.3-flash": ["glm-5-3-flash"],
-    "grok-4.7": ["grok-4-7"],
-    "gpt-5.6-luna": ["gpt-5-6-luna"],
-    "gpt-6-luna": ["gpt-6-luna"],
-    "claude-haiku-5-5": ["claude-haiku-5-5"],
-    "hy3": ["hy3"],
-    "hy4": ["tencent-hy4"],
-    "hy4-preview": ["hy4-preview", "tencent-hy4-preview"],
-    "kimi-k2.7-code": ["kimi-k2-7-code", "kimi-k2-7"],
-    "kimi-k3": ["kimi-k3"],
-    "kimi-k3.1-pro": ["kimi-k3-1-pro"],
-    "mimo-v2.6-flash": ["mimo-v2-6-flash"],
-    "mimo-v2.6-pro": ["mimo-v2-6-pro"],
-    "minimax-m3": ["minimax-m3"],
-    "minimax-m3.1-flash": ["minimax-m3-1-flash"],
-    "longcat-2.0": ["longcat-2-0"],
-    "longcat-2.5-free": ["longcat-2-5"],
-    "step-5-preview": ["step-5-preview"],
-    "qwen3.8-max": ["qwen3-8-max"],
-    "qwen3.8-flash": ["qwen3-8-flash-next", "qwen3-8-flash"],
-    "qwen3.7-plus": ["qwen3-7-plus"],
-    "qwen4-max": ["qwen4-max"],
-    "gemini-4-argon": ["gemini-4-argon"],
-    "muse-spark-1.2-contributor": ["muse-spark-1-2", "muse-spark-1-2-contributor"],
-    "muse-spark-1.3-contributor": ["muse-spark-1-3", "muse-spark-1-3-contributor"],
-    "beam-free": ["beam-1-0", "beam"],
-    "iceman-contributor-free": ["iceman"],
-    "hy4-flash-free": ["hy4-flash"]
+    "deepseek-v4.1-flash": {
+      "expectedName": "DeepSeek V4.1 Flash 1214",
+      "effort": "max"
+    },
+    "glm-5.3": { "expectedName": "GLM-5.3", "slugs": ["glm-5-3"], "effort": "max" },
+    "glm-5.3-flash": { "expectedName": "GLM-5.3-Flash", "slugs": ["glm-5-3-flash"], "effort": "max" },
+    "grok-4.7": { "expectedName": "Grok 4.7", "slugs": ["grok-4-7"], "effort": "xhigh" },
+    "gpt-5.6-luna": { "expectedName": "GPT-5.6 Luna", "slugs": ["gpt-5-6-luna"], "effort": "max" },
+    "gpt-6-luna": { "expectedName": "GPT-6 Luna", "slugs": ["gpt-6-luna"], "effort": "max" },
+    "claude-haiku-5-5": { "expectedName": "Claude Haiku 5.5", "slugs": ["claude-haiku-5-5"], "effort": "max" },
+    "kimi-k3": { "expectedName": "Kimi K3", "slugs": ["kimi-k3"], "effort": "max" },
+    "gemini-4-argon": { "expectedName": "Gemini 4 Argon", "slugs": ["gemini-4-argon"], "effort": "high" },
+    "hy4": { "expectedName": "Hy4", "slugs": ["tencent-hy4"], "aaName": "Tencent Hy4" },
+    "glm-5.4": { "expectedName": "GLM-5.4", "slugs": ["glm-5-4"], "effort": "max" },
+    "minimax-m4": { "expectedName": "MiniMax M4", "slugs": ["minimax-m4"], "effort": "max" },
+    "muse-ember-1.1": { "expectedName": "Muse Ember 1.1", "slugs": ["muse-ember-1-1"], "effort": "max" }
   }
 }

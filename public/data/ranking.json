@@ -19,20 +19,6 @@
           "limited_regions": true
         },
         {
-          "id": "deepseek-v4.1-flash",
-          "name": "DeepSeek V4.1 Flash 1214",
-          "score": 35.5,
-          "raw_score": 10144.9275,
-          "index": 35,
-          "cost_per_task_aa": 0.69,
-          "cost_per_task_opencode": 0.345,
-          "adjustment_factor": 0.5,
-          "monthly_limit": 100,
-          "franchise_pct_per_task": 0.00345,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "glm-5.3-flash",
           "name": "GLM-5.3-Flash",
           "score": 8.3,
@@ -201,20 +187,6 @@
           "franchise_pct_per_task": 0.00147,
           "training": false,
           "limited_regions": true
-        },
-        {
-          "id": "deepseek-v4.1-flash",
-          "name": "DeepSeek V4.1 Flash 1214",
-          "score": 35.7,
-          "raw_score": 8985.5072,
-          "index": 31,
-          "cost_per_task_aa": 0.69,
-          "cost_per_task_opencode": 0.345,
-          "adjustment_factor": 0.5,
-          "monthly_limit": 100,
-          "franchise_pct_per_task": 0.00345,
-          "training": false,
-          "limited_regions": false
         },
         {
           "id": "glm-5.3-flash",
@@ -389,20 +361,6 @@
           "limited_regions": true
         },
         {
-          "id": "deepseek-v4.1-flash",
-          "name": "DeepSeek V4.1 Flash 1214",
-          "score": 17.8,
-          "raw_score": 20289.8551,
-          "index": 35,
-          "cost_per_task_aa": 0.69,
-          "cost_per_task_opencode": 0.345,
-          "adjustment_factor": 0.5,
-          "monthly_limit": 200,
-          "franchise_pct_per_task": 0.001725,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "hy4",
           "name": "Hy4",
           "score": 6.7,
@@ -573,20 +531,6 @@
           "limited_regions": true
         },
         {
-          "id": "deepseek-v4.1-flash",
-          "name": "DeepSeek V4.1 Flash 1214",
-          "score": 17.8,
-          "raw_score": 17971.0145,
-          "index": 31,
-          "cost_per_task_aa": 0.69,
-          "cost_per_task_opencode": 0.345,
-          "adjustment_factor": 0.5,
-          "monthly_limit": 200,
-          "franchise_pct_per_task": 0.001725,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "hy4",
           "name": "Hy4",
           "score": 6.4,
@@ -747,9 +691,14 @@
     "go": {
       "coding": [
         {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
           "id": "deepseek-v4-pro",
           "name": "DeepSeek V4 Pro",
-          "reason": "sem Engineering Index na Artificial Analysis"
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "glm-5.3",
@@ -784,12 +733,12 @@
         {
           "id": "qwen3.8-max",
           "name": "Qwen3.8 Max",
-          "reason": "sem Engineering Index na Artificial Analysis"
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "qwen3.8-flash",
           "name": "Qwen3.8 Flash",
-          "reason": "sem Engineering Index na Artificial Analysis"
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "qwen3.7-plus",
@@ -884,9 +833,14 @@
       ],
       "general": [
         {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
           "id": "deepseek-v4-pro",
           "name": "DeepSeek V4 Pro",
-          "reason": "sem Intelligence Index na Artificial Analysis"
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "glm-5.3",
@@ -921,12 +875,12 @@
         {
           "id": "qwen3.8-max",
           "name": "Qwen3.8 Max",
-          "reason": "sem Intelligence Index na Artificial Analysis"
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "qwen3.8-flash",
           "name": "Qwen3.8 Flash",
-          "reason": "sem Intelligence Index na Artificial Analysis"
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "qwen3.7-plus",
@@ -1023,9 +977,14 @@
     "go_plus": {
       "coding": [
         {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
           "id": "deepseek-v4-pro",
           "name": "DeepSeek V4 Pro",
-          "reason": "sem Engineering Index na Artificial Analysis"
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "glm-5.3",
@@ -1060,12 +1019,12 @@
         {
           "id": "qwen3.8-max",
           "name": "Qwen3.8 Max",
-          "reason": "sem Engineering Index na Artificial Analysis"
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "qwen3.8-flash",
           "name": "Qwen3.8 Flash",
-          "reason": "sem Engineering Index na Artificial Analysis"
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "qwen3.7-plus",
@@ -1160,9 +1119,14 @@
       ],
       "general": [
         {
+          "id": "deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash 1214",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
           "id": "deepseek-v4-pro",
           "name": "DeepSeek V4 Pro",
-          "reason": "sem Intelligence Index na Artificial Analysis"
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "glm-5.3",
@@ -1197,12 +1161,12 @@
         {
           "id": "qwen3.8-max",
           "name": "Qwen3.8 Max",
-          "reason": "sem Intelligence Index na Artificial Analysis"
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "qwen3.8-flash",
           "name": "Qwen3.8 Flash",
-          "reason": "sem Intelligence Index na Artificial Analysis"
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "qwen3.7-plus",
