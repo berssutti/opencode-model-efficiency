@@ -1,13 +1,27 @@
 {
-  "generated_at": "2026-12-21T14:41:39.305Z",
+  "generated_at": "2026-12-21T17:51:25.820Z",
   "intelligence_index_version": "5.1",
   "plans": {
     "go": {
       "coding": [
         {
+          "id": "hy4-flash",
+          "name": "Hy4 flash",
+          "score": 100,
+          "raw_score": 39918.3891,
+          "index": 27,
+          "cost_per_task_aa": 0.0675,
+          "cost_per_task_opencode": 0.067638,
+          "adjustment_factor": 1.002,
+          "monthly_limit": 100,
+          "franchise_pct_per_task": 0.00067638,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "muse-ember-1.1",
           "name": "Muse Ember 1.1",
-          "score": 100,
+          "score": 71.6,
           "raw_score": 28571.4286,
           "index": 42,
           "cost_per_task_aa": 0.0882,
@@ -21,7 +35,7 @@
         {
           "id": "deepseek-v4.1-flash",
           "name": "DeepSeek V4.1 Flash 1214",
-          "score": 29.6,
+          "score": 21.2,
           "raw_score": 8453.6082,
           "index": 41,
           "cost_per_task_aa": 0.97,
@@ -35,7 +49,7 @@
         {
           "id": "glm-5.3-flash",
           "name": "GLM-5.3-Flash",
-          "score": 8.3,
+          "score": 5.9,
           "raw_score": 2370.3704,
           "index": 32,
           "cost_per_task_aa": 0.81,
@@ -49,7 +63,7 @@
         {
           "id": "hy4",
           "name": "Hy4",
-          "score": 6.7,
+          "score": 4.8,
           "raw_score": 1910.9882,
           "index": 38,
           "cost_per_task_aa": 1.19,
@@ -63,7 +77,7 @@
         {
           "id": "gpt-6-luna",
           "name": "GPT-6 Luna",
-          "score": 5.6,
+          "score": 4,
           "raw_score": 1611.1111,
           "index": 29,
           "cost_per_task_aa": 0.27,
@@ -77,7 +91,7 @@
         {
           "id": "mimo-v2.6-pro",
           "name": "MiMo-V2.6-Pro",
-          "score": 5.1,
+          "score": 3.6,
           "raw_score": 1443.1044,
           "index": 31,
           "cost_per_task_aa": 0.32,
@@ -89,23 +103,9 @@
           "limited_regions": false
         },
         {
-          "id": "step-5",
-          "name": "Step 5",
-          "score": 4.7,
-          "raw_score": 1336.7876,
-          "index": 43,
-          "cost_per_task_aa": 1.93,
-          "cost_per_task_opencode": 1.93,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.03216667,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "kimi-k3.1-pro",
           "name": "Kimi K3.1 Pro",
-          "score": 2.2,
+          "score": 1.5,
           "raw_score": 614.3791,
           "index": 47,
           "cost_per_task_aa": 4.59,
@@ -119,7 +119,7 @@
         {
           "id": "minimax-m4",
           "name": "MiniMax M4",
-          "score": 1.3,
+          "score": 0.9,
           "raw_score": 361.2565,
           "index": 46,
           "cost_per_task_aa": 1.91,
@@ -131,9 +131,23 @@
           "limited_regions": false
         },
         {
+          "id": "step-5",
+          "name": "Step 5",
+          "score": 0.8,
+          "raw_score": 334.1969,
+          "index": 43,
+          "cost_per_task_aa": 1.93,
+          "cost_per_task_opencode": 1.93,
+          "adjustment_factor": 1,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.12866667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "claude-haiku-5-5",
           "name": "Claude Haiku 5.5",
-          "score": 0.9,
+          "score": 0.6,
           "raw_score": 256.5789,
           "index": 39,
           "cost_per_task_aa": 2.28,
@@ -147,7 +161,7 @@
         {
           "id": "qwen4-max",
           "name": "Qwen4 Max",
-          "score": 0.6,
+          "score": 0.5,
           "raw_score": 185.4839,
           "index": 46,
           "cost_per_task_aa": 3.72,
@@ -161,7 +175,7 @@
         {
           "id": "glm-5.4",
           "name": "GLM-5.4",
-          "score": 0.3,
+          "score": 0.2,
           "raw_score": 97.432,
           "index": 43,
           "cost_per_task_aa": 6.62,
@@ -189,9 +203,23 @@
       ],
       "general": [
         {
+          "id": "hy4-flash",
+          "name": "Hy4 flash",
+          "score": 100,
+          "raw_score": 32526.0948,
+          "index": 22,
+          "cost_per_task_aa": 0.0675,
+          "cost_per_task_opencode": 0.067638,
+          "adjustment_factor": 1.002,
+          "monthly_limit": 100,
+          "franchise_pct_per_task": 0.00067638,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "muse-ember-1.1",
           "name": "Muse Ember 1.1",
-          "score": 100,
+          "score": 77.4,
           "raw_score": 25170.068,
           "index": 37,
           "cost_per_task_aa": 0.0882,
@@ -205,7 +233,7 @@
         {
           "id": "deepseek-v4.1-flash",
           "name": "DeepSeek V4.1 Flash 1214",
-          "score": 31.1,
+          "score": 24.1,
           "raw_score": 7835.0515,
           "index": 38,
           "cost_per_task_aa": 0.97,
@@ -219,7 +247,7 @@
         {
           "id": "glm-5.3-flash",
           "name": "GLM-5.3-Flash",
-          "score": 7.7,
+          "score": 5.9,
           "raw_score": 1925.9259,
           "index": 26,
           "cost_per_task_aa": 0.81,
@@ -233,7 +261,7 @@
         {
           "id": "hy4",
           "name": "Hy4",
-          "score": 6.4,
+          "score": 4.9,
           "raw_score": 1609.2532,
           "index": 32,
           "cost_per_task_aa": 1.19,
@@ -247,7 +275,7 @@
         {
           "id": "gpt-6-luna",
           "name": "GPT-6 Luna",
-          "score": 5.3,
+          "score": 4.1,
           "raw_score": 1333.3333,
           "index": 24,
           "cost_per_task_aa": 0.27,
@@ -261,7 +289,7 @@
         {
           "id": "mimo-v2.6-pro",
           "name": "MiMo-V2.6-Pro",
-          "score": 5,
+          "score": 3.9,
           "raw_score": 1256.8974,
           "index": 27,
           "cost_per_task_aa": 0.32,
@@ -273,23 +301,9 @@
           "limited_regions": false
         },
         {
-          "id": "step-5",
-          "name": "Step 5",
-          "score": 4.4,
-          "raw_score": 1119.171,
-          "index": 36,
-          "cost_per_task_aa": 1.93,
-          "cost_per_task_opencode": 1.93,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.03216667,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "kimi-k3.1-pro",
           "name": "Kimi K3.1 Pro",
-          "score": 2.2,
+          "score": 1.7,
           "raw_score": 562.0915,
           "index": 43,
           "cost_per_task_aa": 4.59,
@@ -303,7 +317,7 @@
         {
           "id": "minimax-m4",
           "name": "MiniMax M4",
-          "score": 1.3,
+          "score": 1,
           "raw_score": 337.6963,
           "index": 43,
           "cost_per_task_aa": 1.91,
@@ -315,9 +329,23 @@
           "limited_regions": false
         },
         {
+          "id": "step-5",
+          "name": "Step 5",
+          "score": 0.9,
+          "raw_score": 279.7927,
+          "index": 36,
+          "cost_per_task_aa": 1.93,
+          "cost_per_task_opencode": 1.93,
+          "adjustment_factor": 1,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.12866667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "claude-haiku-5-5",
           "name": "Claude Haiku 5.5",
-          "score": 0.9,
+          "score": 0.7,
           "raw_score": 223.6842,
           "index": 34,
           "cost_per_task_aa": 2.28,
@@ -331,7 +359,7 @@
         {
           "id": "qwen4-max",
           "name": "Qwen4 Max",
-          "score": 0.6,
+          "score": 0.5,
           "raw_score": 157.2581,
           "index": 39,
           "cost_per_task_aa": 3.72,
@@ -387,6 +415,20 @@
           "franchise_pct_per_task": 0.0003675,
           "training": false,
           "limited_regions": true
+        },
+        {
+          "id": "hy4-flash",
+          "name": "Hy4 flash",
+          "score": 69.9,
+          "raw_score": 79836.7781,
+          "index": 27,
+          "cost_per_task_aa": 0.0675,
+          "cost_per_task_opencode": 0.067638,
+          "adjustment_factor": 1.002,
+          "monthly_limit": 200,
+          "franchise_pct_per_task": 0.00033819,
+          "training": false,
+          "limited_regions": false
         },
         {
           "id": "deepseek-v4.1-flash",
@@ -459,20 +501,6 @@
           "limited_regions": false
         },
         {
-          "id": "step-5",
-          "name": "Step 5",
-          "score": 3.5,
-          "raw_score": 4010.3627,
-          "index": 43,
-          "cost_per_task_aa": 1.93,
-          "cost_per_task_opencode": 1.93,
-          "adjustment_factor": 1,
-          "monthly_limit": 180,
-          "franchise_pct_per_task": 0.01072222,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "minimax-m4",
           "name": "MiniMax M4",
           "score": 1.3,
@@ -483,6 +511,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 60,
           "franchise_pct_per_task": 0.03183333,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "step-5",
+          "name": "Step 5",
+          "score": 1.2,
+          "raw_score": 1336.7876,
+          "index": 43,
+          "cost_per_task_aa": 1.93,
+          "cost_per_task_opencode": 1.93,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.03216667,
           "training": false,
           "limited_regions": false
         },
@@ -573,6 +615,20 @@
           "limited_regions": true
         },
         {
+          "id": "hy4-flash",
+          "name": "Hy4 flash",
+          "score": 64.6,
+          "raw_score": 65052.1896,
+          "index": 22,
+          "cost_per_task_aa": 0.0675,
+          "cost_per_task_opencode": 0.067638,
+          "adjustment_factor": 1.002,
+          "monthly_limit": 200,
+          "franchise_pct_per_task": 0.00033819,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "deepseek-v4.1-flash",
           "name": "DeepSeek V4.1 Flash 1214",
           "score": 15.6,
@@ -643,20 +699,6 @@
           "limited_regions": false
         },
         {
-          "id": "step-5",
-          "name": "Step 5",
-          "score": 3.3,
-          "raw_score": 3357.513,
-          "index": 36,
-          "cost_per_task_aa": 1.93,
-          "cost_per_task_opencode": 1.93,
-          "adjustment_factor": 1,
-          "monthly_limit": 180,
-          "franchise_pct_per_task": 0.01072222,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "minimax-m4",
           "name": "MiniMax M4",
           "score": 1.3,
@@ -681,6 +723,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 120,
           "franchise_pct_per_task": 0.03825,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "step-5",
+          "name": "Step 5",
+          "score": 1.1,
+          "raw_score": 1119.171,
+          "index": 36,
+          "cost_per_task_aa": 1.93,
+          "cost_per_task_opencode": 1.93,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.03216667,
           "training": false,
           "limited_regions": false
         },
@@ -842,11 +898,6 @@
           "reason": "sem correspondência na Artificial Analysis"
         },
         {
-          "id": "hy4-flash",
-          "name": "Hy4 flash",
-          "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
           "id": "beam-contributor",
           "name": "Beam Contributor",
           "reason": "modelo gratuito — não consome franquia"
@@ -976,11 +1027,6 @@
         {
           "id": "gemini-embedding-2",
           "name": "Gemini Embedding 2",
-          "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
-          "id": "hy4-flash",
-          "name": "Hy4 flash",
           "reason": "sem correspondência na Artificial Analysis"
         },
         {
@@ -1118,11 +1164,6 @@
           "reason": "sem correspondência na Artificial Analysis"
         },
         {
-          "id": "hy4-flash",
-          "name": "Hy4 flash",
-          "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
           "id": "beam-contributor",
           "name": "Beam Contributor",
           "reason": "modelo gratuito — não consome franquia"
@@ -1252,11 +1293,6 @@
         {
           "id": "gemini-embedding-2",
           "name": "Gemini Embedding 2",
-          "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
-          "id": "hy4-flash",
-          "name": "Hy4 flash",
           "reason": "sem correspondência na Artificial Analysis"
         },
         {

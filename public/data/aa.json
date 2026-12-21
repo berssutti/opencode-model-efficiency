@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:41:39.305Z",
+  "generated_at": "2026-12-21T17:51:25.820Z",
   "intelligence_index_version": "5.1",
   "models": [
     {
@@ -266,6 +266,20 @@
         "input": 1,
         "output": 2.7,
         "cache_read": 0.1
+      }
+    },
+    {
+      "opencode_id": "hy4-flash",
+      "slug": "tencent-hy4-flash",
+      "name": "Tencent Hy4 Flash",
+      "creator": "Tencent",
+      "intelligence_index": 22,
+      "engineering_index": 27,
+      "cost_per_task": 0.0675,
+      "prices": {
+        "input": 0.07,
+        "output": 0.28,
+        "cache_read": 0.003
       }
     },
     {

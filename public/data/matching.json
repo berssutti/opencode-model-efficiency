@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:41:39.305Z",
+  "generated_at": "2026-12-21T17:51:25.820Z",
   "source": "api",
   "candidates_checked": 812,
   "models": [
@@ -356,10 +356,15 @@
     },
     {
       "opencode_id": "hy4-flash",
-      "status": "unmatched",
-      "candidates": [],
+      "status": "matched",
+      "candidates": [
+        "tencent-hy4-flash"
+      ],
+      "via": "slug",
       "opencode_name": "Hy4 flash",
-      "accepted": false
+      "accepted": true,
+      "aa_name": "Tencent Hy4 Flash",
+      "slug": "tencent-hy4-flash"
     },
     {
       "opencode_id": "beam-contributor",
