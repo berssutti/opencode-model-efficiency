@@ -85,6 +85,33 @@ const general = buildRanking(models, aaById, 'go', 'intelligence_index')
 assert.ok(general.entries.some((entry) => entry.id === 'sem-eng'), 'sem Engineering entra no geral')
 assert.equal(general.entries.length, 3)
 
+// Cada ranking exige apenas seu próprio índice, mas ambos exigem custo.
+const independentModels = [
+  model({ id: 'sem-int', name: 'Sem Intelligence' }),
+  model({ id: 'sem-custo', name: 'Sem custo' }),
+]
+const independentAa = new Map<string, AAModel>([
+  ['sem-int', aa({ opencode_id: 'sem-int', intelligence_index: null, engineering_index: 40, cost_per_task: 2 })],
+  ['sem-custo', aa({ opencode_id: 'sem-custo', intelligence_index: 50, engineering_index: 40, cost_per_task: null })],
+])
+const independentCoding = buildRanking(independentModels, independentAa, 'go', 'engineering_index')
+const independentGeneral = buildRanking(independentModels, independentAa, 'go', 'intelligence_index')
+
+assert.equal(independentCoding.entries.find((entry) => entry.id === 'sem-int')?.raw_score, 2000)
+assert.ok(!independentCoding.excluded.some((entry) => entry.id === 'sem-int'))
+assert.ok(!independentGeneral.entries.some((entry) => entry.id === 'sem-int'))
+assert.equal(
+  independentGeneral.excluded.find((entry) => entry.id === 'sem-int')?.reason,
+  'sem Intelligence Index na Artificial Analysis',
+)
+for (const ranking of [independentCoding, independentGeneral]) {
+  assert.ok(!ranking.entries.some((entry) => entry.id === 'sem-custo'))
+  assert.equal(
+    ranking.excluded.find((entry) => entry.id === 'sem-custo')?.reason,
+    'sem custo por tarefa na Artificial Analysis',
+  )
+}
+
 // Go Plus com limite diferente
 const plusModels = [model({ id: 'a', name: 'A', monthly_usage: { go: 100, go_plus: 400 } })]
 const plus = buildRanking(plusModels, aaById, 'go_plus', 'engineering_index')

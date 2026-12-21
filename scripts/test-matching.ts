@@ -28,6 +28,12 @@ function aa(slug: string, name: string, evaluations?: RawAaModel['evaluations'])
 }
 
 const noMappings: MappingsFile = { models: {} }
+const hy4Flash = model('hy4-flash', 'Hy4 flash')
+const tencentHy4Flash = aa('tencent-hy4-flash', 'Tencent Hy4 Flash')
+const [hy4FlashMatch] = matchAaModels([hy4Flash], [tencentHy4Flash], mappings)
+assert.equal(hy4FlashMatch.status, 'matched')
+assert.equal(hy4FlashMatch.aa, tencentHy4Flash)
+
 const flash = model('deepseek-v4.1-flash', 'DeepSeek V4.1 Flash 1214')
 const flash1214 = aa('deepseek-v4-1-flash-1214', 'DeepSeek V4.1 Flash 1214 (Max)')
 const flash1017 = aa('deepseek-v4-1-flash-1017', 'DeepSeek V4.1 Flash 1017 (Max)', {

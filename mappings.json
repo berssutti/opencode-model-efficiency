@@ -13,6 +13,7 @@
     "kimi-k3": { "expectedName": "Kimi K3", "slugs": ["kimi-k3"], "effort": "max" },
     "gemini-4-argon": { "expectedName": "Gemini 4 Argon", "slugs": ["gemini-4-argon"], "effort": "high" },
     "hy4": { "expectedName": "Hy4", "slugs": ["tencent-hy4"], "aaName": "Tencent Hy4" },
+    "hy4-flash": { "expectedName": "Hy4 flash", "slugs": ["tencent-hy4-flash"], "aaName": "Tencent Hy4 Flash" },
     "glm-5.4": { "expectedName": "GLM-5.4", "slugs": ["glm-5-4"], "effort": "max" },
     "minimax-m4": { "expectedName": "MiniMax M4", "slugs": ["minimax-m4"], "effort": "max" },
     "muse-ember-1.1": { "expectedName": "Muse Ember 1.1", "slugs": ["muse-ember-1-1"], "effort": "max" }
