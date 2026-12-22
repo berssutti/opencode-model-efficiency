@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:51:25.820Z",
+  "generated_at": "2026-12-22T13:44:29.723Z",
   "intelligence_index_version": "5.1",
   "models": [
     {
@@ -196,20 +196,6 @@
         "input": 0.4,
         "output": 1.6,
         "cache_read": 0.08
-      }
-    },
-    {
-      "opencode_id": "kimi-k3.1-pro",
-      "slug": "kimi-k3-1-pro",
-      "name": "Kimi K3.1 Pro",
-      "creator": "Kimi",
-      "intelligence_index": 43,
-      "engineering_index": 47,
-      "cost_per_task": 4.59,
-      "prices": {
-        "input": 2,
-        "output": 10,
-        "cache_read": 0.2
       }
     },
     {

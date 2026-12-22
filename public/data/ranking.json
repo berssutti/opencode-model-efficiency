@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:51:25.820Z",
+  "generated_at": "2026-12-22T13:44:29.723Z",
   "intelligence_index_version": "5.1",
   "plans": {
     "go": {
@@ -103,20 +103,6 @@
           "limited_regions": false
         },
         {
-          "id": "kimi-k3.1-pro",
-          "name": "Kimi K3.1 Pro",
-          "score": 1.5,
-          "raw_score": 614.3791,
-          "index": 47,
-          "cost_per_task_aa": 4.59,
-          "cost_per_task_opencode": 4.59,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.0765,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "minimax-m4",
           "name": "MiniMax M4",
           "score": 0.9,
@@ -198,7 +184,7 @@
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.99266667,
           "training": false,
-          "limited_regions": false
+          "limited_regions": true
         }
       ],
       "general": [
@@ -301,20 +287,6 @@
           "limited_regions": false
         },
         {
-          "id": "kimi-k3.1-pro",
-          "name": "Kimi K3.1 Pro",
-          "score": 1.7,
-          "raw_score": 562.0915,
-          "index": 43,
-          "cost_per_task_aa": 4.59,
-          "cost_per_task_opencode": 4.59,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.0765,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "minimax-m4",
           "name": "MiniMax M4",
           "score": 1,
@@ -396,7 +368,7 @@
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.99266667,
           "training": false,
-          "limited_regions": false
+          "limited_regions": true
         }
       ]
     },
@@ -529,20 +501,6 @@
           "limited_regions": false
         },
         {
-          "id": "kimi-k3.1-pro",
-          "name": "Kimi K3.1 Pro",
-          "score": 1.1,
-          "raw_score": 1228.7582,
-          "index": 47,
-          "cost_per_task_aa": 4.59,
-          "cost_per_task_opencode": 4.59,
-          "adjustment_factor": 1,
-          "monthly_limit": 120,
-          "franchise_pct_per_task": 0.03825,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "claude-haiku-5-5",
           "name": "Claude Haiku 5.5",
           "score": 0.9,
@@ -596,7 +554,7 @@
           "monthly_limit": 60,
           "franchise_pct_per_task": 0.24816667,
           "training": false,
-          "limited_regions": false
+          "limited_regions": true
         }
       ],
       "general": [
@@ -713,20 +671,6 @@
           "limited_regions": false
         },
         {
-          "id": "kimi-k3.1-pro",
-          "name": "Kimi K3.1 Pro",
-          "score": 1.1,
-          "raw_score": 1124.183,
-          "index": 43,
-          "cost_per_task_aa": 4.59,
-          "cost_per_task_opencode": 4.59,
-          "adjustment_factor": 1,
-          "monthly_limit": 120,
-          "franchise_pct_per_task": 0.03825,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "step-5",
           "name": "Step 5",
           "score": 1.1,
@@ -794,7 +738,7 @@
           "monthly_limit": 60,
           "franchise_pct_per_task": 0.24816667,
           "training": false,
-          "limited_regions": false
+          "limited_regions": true
         }
       ]
     }
@@ -851,6 +795,11 @@
           "id": "qwen3.7-plus",
           "name": "Qwen3.7 Plus",
           "reason": "sem Engineering Index na Artificial Analysis"
+        },
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "iceman-contributor-free",
@@ -983,6 +932,11 @@
           "id": "qwen3.7-plus",
           "name": "Qwen3.7 Plus",
           "reason": "sem Intelligence Index na Artificial Analysis"
+        },
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "iceman-contributor-free",
@@ -1119,6 +1073,11 @@
           "reason": "sem Engineering Index na Artificial Analysis"
         },
         {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "reason": "sem correspondência na Artificial Analysis"
+        },
+        {
           "id": "iceman-contributor-free",
           "name": "Iceman Contributor Free",
           "reason": "modelo gratuito — não consome franquia"
@@ -1249,6 +1208,11 @@
           "id": "qwen3.7-plus",
           "name": "Qwen3.7 Plus",
           "reason": "sem Intelligence Index na Artificial Analysis"
+        },
+        {
+          "id": "kimi-k3.1-pro",
+          "name": "Kimi K3.1 Pro",
+          "reason": "sem correspondência na Artificial Analysis"
         },
         {
           "id": "iceman-contributor-free",

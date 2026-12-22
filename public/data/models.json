@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T17:51:25.820Z",
+  "generated_at": "2026-12-22T13:44:29.723Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
@@ -100,7 +100,7 @@
         "go_plus": 60
       },
       "training": false,
-      "limited_regions": false,
+      "limited_regions": true,
       "free": false,
       "has_pricing_complexity": false
     },

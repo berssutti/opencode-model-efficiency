@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T17:51:25.820Z",
+  "generated_at": "2026-12-22T13:44:29.723Z",
   "source": "api",
-  "candidates_checked": 812,
+  "candidates_checked": 827,
   "models": [
     {
       "opencode_id": "deepseek-v4.1-flash",
@@ -235,15 +235,17 @@
     },
     {
       "opencode_id": "kimi-k3.1-pro",
-      "status": "matched",
+      "status": "variant_mismatch",
       "candidates": [
-        "kimi-k3-1-pro"
+        "kimi-k3-1-pro",
+        "kimi-k3-1-pro-high"
       ],
-      "via": "name",
       "opencode_name": "Kimi K3.1 Pro",
-      "accepted": true,
-      "aa_name": "Kimi K3.1 Pro",
-      "slug": "kimi-k3-1-pro"
+      "accepted": false,
+      "previous_aa": {
+        "slug": "kimi-k3-1-pro",
+        "name": "Kimi K3.1 Pro"
+      }
     },
     {
       "opencode_id": "iceman-contributor-free",
