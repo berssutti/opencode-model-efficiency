@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:44:29.723Z",
+  "generated_at": "2026-12-23T13:25:54.461Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
@@ -995,6 +995,30 @@
       "monthly_usage": {
         "go": 20,
         "go_plus": 80
+      },
+      "training": false,
+      "limited_regions": false,
+      "free": false,
+      "has_pricing_complexity": true
+    },
+    {
+      "id": "kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "description": "Smaller, faster multimodal Kimi model with a 1M-token context window and always-on reasoning for everyday coding, research, and agentic tasks",
+      "family": "kimi-flash",
+      "open_weights": false,
+      "context": 1048576,
+      "max_output": 1048576,
+      "prices": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006,
+        "cache_write": 0.3
+      },
+      "price_overrides": [],
+      "monthly_usage": {
+        "go": 15,
+        "go_plus": 60
       },
       "training": false,
       "limited_regions": false,
