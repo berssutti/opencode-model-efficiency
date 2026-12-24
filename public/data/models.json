@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:25:54.461Z",
+  "generated_at": "2026-12-24T13:32:39.583Z",
   "models": [
     {
       "id": "deepseek-v4.1-flash",
@@ -745,7 +745,7 @@
     },
     {
       "id": "hy4-flash",
-      "name": "Hy4 flash",
+      "name": "Hy4.1 flash",
       "description": "Tencent's lower-cost Hy4 tier for everyday agent and productivity tasks, with image understanding and a 1M-token context window.",
       "family": "hy-flash",
       "open_weights": true,
@@ -793,7 +793,7 @@
       "name": "GLM-5.4",
       "description": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
       "family": "glm",
-      "open_weights": false,
+      "open_weights": true,
       "context": 1000000,
       "max_output": 131072,
       "prices": {
@@ -834,27 +834,6 @@
       "training": false,
       "limited_regions": false,
       "free": false,
-      "has_pricing_complexity": false
-    },
-    {
-      "id": "subq-savant-1.4-free",
-      "name": "SubQ Savant 1.4 Free",
-      "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
-      "family": "subq-savant",
-      "open_weights": false,
-      "context": 4194304,
-      "max_output": 4194304,
-      "prices": {
-        "input": 0,
-        "output": 0,
-        "cache_read": 0,
-        "cache_write": null
-      },
-      "price_overrides": [],
-      "monthly_usage": null,
-      "training": false,
-      "limited_regions": true,
-      "free": true,
       "has_pricing_complexity": false
     },
     {
@@ -1024,6 +1003,54 @@
       "limited_regions": false,
       "free": false,
       "has_pricing_complexity": true
+    },
+    {
+      "id": "subq-savant-1.4",
+      "name": "SubQ Savant 1.4",
+      "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+      "family": "subq-savant",
+      "open_weights": false,
+      "context": 4194304,
+      "max_output": 4194304,
+      "prices": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.01,
+        "cache_write": null
+      },
+      "price_overrides": [],
+      "monthly_usage": {
+        "go": 30,
+        "go_plus": 120
+      },
+      "training": false,
+      "limited_regions": true,
+      "free": false,
+      "has_pricing_complexity": false
+    },
+    {
+      "id": "subq-savant-1.5",
+      "name": "SubQ Savant 1.5",
+      "description": "Subquadratic's long-context reasoning model that reads up to 4M tokens in one request, with tool calling, structured outputs, and image and PDF input",
+      "family": "subq-savant",
+      "open_weights": false,
+      "context": 4194304,
+      "max_output": 4194304,
+      "prices": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.01,
+        "cache_write": null
+      },
+      "price_overrides": [],
+      "monthly_usage": {
+        "go": 30,
+        "go_plus": 120
+      },
+      "training": false,
+      "limited_regions": true,
+      "free": false,
+      "has_pricing_complexity": false
     }
   ]
 }

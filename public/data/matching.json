@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:25:54.461Z",
+  "generated_at": "2026-12-24T13:32:39.583Z",
   "source": "api",
   "candidates_checked": 826,
   "models": [
@@ -354,15 +354,15 @@
     },
     {
       "opencode_id": "hy4-flash",
-      "status": "matched",
-      "candidates": [
-        "tencent-hy4-flash"
-      ],
-      "via": "slug",
-      "opencode_name": "Hy4 flash",
-      "accepted": true,
-      "aa_name": "Tencent Hy4 Flash",
-      "slug": "tencent-hy4-flash"
+      "status": "stale_mapping",
+      "candidates": [],
+      "opencode_name": "Hy4.1 flash",
+      "accepted": false,
+      "previous_name": "Hy4 flash",
+      "previous_aa": {
+        "slug": "tencent-hy4-flash",
+        "name": "Tencent Hy4 Flash"
+      }
     },
     {
       "opencode_id": "beam-contributor",
@@ -394,13 +394,6 @@
       "accepted": true,
       "aa_name": "MiniMax-M4 (Max)",
       "slug": "minimax-m4"
-    },
-    {
-      "opencode_id": "subq-savant-1.4-free",
-      "status": "unmatched",
-      "candidates": [],
-      "opencode_name": "SubQ Savant 1.4 Free",
-      "accepted": false
     },
     {
       "opencode_id": "muse-ember-1.1",
@@ -457,6 +450,25 @@
       ],
       "opencode_name": "Kimi K3.2 Flash",
       "accepted": false
+    },
+    {
+      "opencode_id": "subq-savant-1.4",
+      "status": "unmatched",
+      "candidates": [],
+      "opencode_name": "SubQ Savant 1.4",
+      "accepted": false
+    },
+    {
+      "opencode_id": "subq-savant-1.5",
+      "status": "matched",
+      "candidates": [
+        "subq-savant-1-5"
+      ],
+      "via": "name",
+      "opencode_name": "SubQ Savant 1.5",
+      "accepted": true,
+      "aa_name": "SubQ Savant 1.5",
+      "slug": "subq-savant-1-5"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:25:54.461Z",
+  "generated_at": "2026-12-24T13:32:39.583Z",
   "intelligence_index_version": "5.1",
   "models": [
     {
@@ -7,9 +7,9 @@
       "slug": "deepseek-v4-1-flash",
       "name": "DeepSeek V4.1 Flash 1214 (Max)",
       "creator": "DeepSeek",
-      "intelligence_index": 38,
-      "engineering_index": 41,
-      "cost_per_task": 0.97,
+      "intelligence_index": 40,
+      "engineering_index": 42,
+      "cost_per_task": 1.17,
       "prices": {
         "input": 0.3,
         "output": 1.2,
@@ -37,7 +37,7 @@
       "creator": "SpaceXAI",
       "intelligence_index": 34,
       "engineering_index": 39,
-      "cost_per_task": 14.89,
+      "cost_per_task": 16.07,
       "prices": {
         "input": 2,
         "output": 6,
@@ -233,7 +233,7 @@
       "creator": "Alibaba",
       "intelligence_index": 39,
       "engineering_index": 46,
-      "cost_per_task": 3.72,
+      "cost_per_task": 3.65,
       "prices": {
         "input": 1.5,
         "output": 4.5,
@@ -245,27 +245,13 @@
       "slug": "step-5",
       "name": "Step 5",
       "creator": "StepFun",
-      "intelligence_index": 36,
+      "intelligence_index": 37,
       "engineering_index": 43,
-      "cost_per_task": 1.93,
+      "cost_per_task": 1.9,
       "prices": {
         "input": 1,
         "output": 2.7,
         "cache_read": 0.1
-      }
-    },
-    {
-      "opencode_id": "hy4-flash",
-      "slug": "tencent-hy4-flash",
-      "name": "Tencent Hy4 Flash",
-      "creator": "Tencent",
-      "intelligence_index": 22,
-      "engineering_index": 27,
-      "cost_per_task": 0.0675,
-      "prices": {
-        "input": 0.07,
-        "output": 0.28,
-        "cache_read": 0.003
       }
     },
     {
@@ -275,7 +261,7 @@
       "creator": "Z.ai",
       "intelligence_index": 37,
       "engineering_index": 43,
-      "cost_per_task": 6.62,
+      "cost_per_task": 6.57,
       "prices": {
         "input": 1.4,
         "output": 4.4,
@@ -288,8 +274,8 @@
       "name": "MiniMax-M4 (Max)",
       "creator": "MiniMax",
       "intelligence_index": 43,
-      "engineering_index": 46,
-      "cost_per_task": 1.91,
+      "engineering_index": 47,
+      "cost_per_task": 1.8,
       "prices": {
         "input": 0.8,
         "output": 3.1,
@@ -303,11 +289,25 @@
       "creator": "Meta",
       "intelligence_index": 37,
       "engineering_index": 42,
-      "cost_per_task": 0.0882,
+      "cost_per_task": 0.0932,
       "prices": {
         "input": 0.07,
         "output": 0.35,
         "cache_read": 0.002
+      }
+    },
+    {
+      "opencode_id": "subq-savant-1.5",
+      "slug": "subq-savant-1-5",
+      "name": "SubQ Savant 1.5",
+      "creator": "Subquadratic",
+      "intelligence_index": 38,
+      "engineering_index": 40,
+      "cost_per_task": 0.92,
+      "prices": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.01
       }
     }
   ]
