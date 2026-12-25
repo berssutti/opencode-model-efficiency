@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T13:32:39.583Z",
+  "generated_at": "2026-12-25T13:23:37.872Z",
   "source": "api",
-  "candidates_checked": 826,
+  "candidates_checked": 827,
   "models": [
     {
       "opencode_id": "deepseek-v4.1-flash",
@@ -357,12 +357,7 @@
       "status": "stale_mapping",
       "candidates": [],
       "opencode_name": "Hy4.1 flash",
-      "accepted": false,
-      "previous_name": "Hy4 flash",
-      "previous_aa": {
-        "slug": "tencent-hy4-flash",
-        "name": "Tencent Hy4 Flash"
-      }
+      "accepted": false
     },
     {
       "opencode_id": "beam-contributor",
