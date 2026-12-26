@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T13:23:37.872Z",
+  "generated_at": "2026-12-26T12:42:50.596Z",
   "source": "api",
-  "candidates_checked": 827,
+  "candidates_checked": 828,
   "models": [
     {
       "opencode_id": "deepseek-v4.1-flash",
