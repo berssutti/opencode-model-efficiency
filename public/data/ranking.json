@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:42:50.596Z",
+  "generated_at": "2026-12-27T12:53:57.856Z",
   "intelligence_index_version": "5.1",
   "plans": {
     "go": {
@@ -33,20 +33,6 @@
           "limited_regions": false
         },
         {
-          "id": "glm-5.3-flash",
-          "name": "GLM-5.3-Flash",
-          "score": 8.8,
-          "raw_score": 2370.3704,
-          "index": 32,
-          "cost_per_task_aa": 0.81,
-          "cost_per_task_opencode": 0.81,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.0135,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "hy4",
           "name": "Hy4",
           "score": 7.1,
@@ -71,6 +57,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.018,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "glm-5.3-flash",
+          "name": "GLM-5.3-Flash",
+          "score": 5.6,
+          "raw_score": 1523.8095,
+          "index": 32,
+          "cost_per_task_aa": 1.26,
+          "cost_per_task_opencode": 1.26,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.021,
           "training": false,
           "limited_regions": false
         },
@@ -131,6 +131,20 @@
           "limited_regions": false
         },
         {
+          "id": "qwen4-max",
+          "name": "Qwen4 Max",
+          "score": 1.1,
+          "raw_score": 289.916,
+          "index": 46,
+          "cost_per_task_aa": 2.38,
+          "cost_per_task_opencode": 2.38,
+          "adjustment_factor": 1,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.15866667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "claude-haiku-5-5",
           "name": "Claude Haiku 5.5",
           "score": 0.9,
@@ -145,30 +159,16 @@
           "limited_regions": false
         },
         {
-          "id": "qwen4-max",
-          "name": "Qwen4 Max",
-          "score": 0.7,
-          "raw_score": 189.0411,
-          "index": 46,
-          "cost_per_task_aa": 3.65,
-          "cost_per_task_opencode": 3.65,
-          "adjustment_factor": 1,
-          "monthly_limit": 15,
-          "franchise_pct_per_task": 0.24333333,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "glm-5.4",
           "name": "GLM-5.4",
-          "score": 0.4,
-          "raw_score": 98.1735,
+          "score": 0.3,
+          "raw_score": 69.7297,
           "index": 43,
-          "cost_per_task_aa": 6.57,
-          "cost_per_task_opencode": 6.57,
+          "cost_per_task_aa": 9.25,
+          "cost_per_task_opencode": 9.25,
           "adjustment_factor": 1,
           "monthly_limit": 15,
-          "franchise_pct_per_task": 0.438,
+          "franchise_pct_per_task": 0.61666667,
           "training": false,
           "limited_regions": false
         },
@@ -213,20 +213,6 @@
           "adjustment_factor": 0.5,
           "monthly_limit": 100,
           "franchise_pct_per_task": 0.00585,
-          "training": false,
-          "limited_regions": false
-        },
-        {
-          "id": "glm-5.3-flash",
-          "name": "GLM-5.3-Flash",
-          "score": 8.1,
-          "raw_score": 1925.9259,
-          "index": 26,
-          "cost_per_task_aa": 0.81,
-          "cost_per_task_opencode": 0.81,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.0135,
           "training": false,
           "limited_regions": false
         },
@@ -287,6 +273,20 @@
           "limited_regions": true
         },
         {
+          "id": "glm-5.3-flash",
+          "name": "GLM-5.3-Flash",
+          "score": 5.2,
+          "raw_score": 1238.0952,
+          "index": 26,
+          "cost_per_task_aa": 1.26,
+          "cost_per_task_opencode": 1.26,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.021,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "minimax-m4",
           "name": "MiniMax M4",
           "score": 1.5,
@@ -315,6 +315,20 @@
           "limited_regions": false
         },
         {
+          "id": "qwen4-max",
+          "name": "Qwen4 Max",
+          "score": 1,
+          "raw_score": 245.7983,
+          "index": 39,
+          "cost_per_task_aa": 2.38,
+          "cost_per_task_opencode": 2.38,
+          "adjustment_factor": 1,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.15866667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "claude-haiku-5-5",
           "name": "Claude Haiku 5.5",
           "score": 0.9,
@@ -329,30 +343,16 @@
           "limited_regions": false
         },
         {
-          "id": "qwen4-max",
-          "name": "Qwen4 Max",
-          "score": 0.7,
-          "raw_score": 160.274,
-          "index": 39,
-          "cost_per_task_aa": 3.65,
-          "cost_per_task_opencode": 3.65,
-          "adjustment_factor": 1,
-          "monthly_limit": 15,
-          "franchise_pct_per_task": 0.24333333,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "glm-5.4",
           "name": "GLM-5.4",
-          "score": 0.4,
-          "raw_score": 84.4749,
+          "score": 0.3,
+          "raw_score": 60,
           "index": 37,
-          "cost_per_task_aa": 6.57,
-          "cost_per_task_opencode": 6.57,
+          "cost_per_task_aa": 9.25,
+          "cost_per_task_opencode": 9.25,
           "adjustment_factor": 1,
           "monthly_limit": 15,
-          "franchise_pct_per_task": 0.438,
+          "franchise_pct_per_task": 0.61666667,
           "training": false,
           "limited_regions": false
         },
@@ -417,20 +417,6 @@
           "limited_regions": false
         },
         {
-          "id": "glm-5.3-flash",
-          "name": "GLM-5.3-Flash",
-          "score": 6.6,
-          "raw_score": 7111.1111,
-          "index": 32,
-          "cost_per_task_aa": 0.81,
-          "cost_per_task_opencode": 0.81,
-          "adjustment_factor": 1,
-          "monthly_limit": 180,
-          "franchise_pct_per_task": 0.0045,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "gpt-6-luna",
           "name": "GPT-6 Luna",
           "score": 6,
@@ -473,6 +459,20 @@
           "limited_regions": true
         },
         {
+          "id": "glm-5.3-flash",
+          "name": "GLM-5.3-Flash",
+          "score": 4.2,
+          "raw_score": 4571.4286,
+          "index": 32,
+          "cost_per_task_aa": 1.26,
+          "cost_per_task_opencode": 1.26,
+          "adjustment_factor": 1,
+          "monthly_limit": 180,
+          "franchise_pct_per_task": 0.007,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "minimax-m4",
           "name": "MiniMax M4",
           "score": 1.4,
@@ -501,6 +501,20 @@
           "limited_regions": false
         },
         {
+          "id": "qwen4-max",
+          "name": "Qwen4 Max",
+          "score": 1.1,
+          "raw_score": 1159.6639,
+          "index": 46,
+          "cost_per_task_aa": 2.38,
+          "cost_per_task_opencode": 2.38,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.03966667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "claude-haiku-5-5",
           "name": "Claude Haiku 5.5",
           "score": 0.9,
@@ -515,30 +529,16 @@
           "limited_regions": false
         },
         {
-          "id": "qwen4-max",
-          "name": "Qwen4 Max",
-          "score": 0.7,
-          "raw_score": 756.1644,
-          "index": 46,
-          "cost_per_task_aa": 3.65,
-          "cost_per_task_opencode": 3.65,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.06083333,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "glm-5.4",
           "name": "GLM-5.4",
-          "score": 0.4,
-          "raw_score": 392.6941,
+          "score": 0.3,
+          "raw_score": 278.9189,
           "index": 43,
-          "cost_per_task_aa": 6.57,
-          "cost_per_task_opencode": 6.57,
+          "cost_per_task_aa": 9.25,
+          "cost_per_task_opencode": 9.25,
           "adjustment_factor": 1,
           "monthly_limit": 60,
-          "franchise_pct_per_task": 0.1095,
+          "franchise_pct_per_task": 0.15416667,
           "training": false,
           "limited_regions": false
         },
@@ -601,20 +601,6 @@
           "limited_regions": false
         },
         {
-          "id": "glm-5.3-flash",
-          "name": "GLM-5.3-Flash",
-          "score": 6.1,
-          "raw_score": 5777.7778,
-          "index": 26,
-          "cost_per_task_aa": 0.81,
-          "cost_per_task_opencode": 0.81,
-          "adjustment_factor": 1,
-          "monthly_limit": 180,
-          "franchise_pct_per_task": 0.0045,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "gpt-6-luna",
           "name": "GPT-6 Luna",
           "score": 5.6,
@@ -657,6 +643,20 @@
           "limited_regions": true
         },
         {
+          "id": "glm-5.3-flash",
+          "name": "GLM-5.3-Flash",
+          "score": 3.9,
+          "raw_score": 3714.2857,
+          "index": 26,
+          "cost_per_task_aa": 1.26,
+          "cost_per_task_opencode": 1.26,
+          "adjustment_factor": 1,
+          "monthly_limit": 180,
+          "franchise_pct_per_task": 0.007,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "minimax-m4",
           "name": "MiniMax M4",
           "score": 1.5,
@@ -685,6 +685,20 @@
           "limited_regions": false
         },
         {
+          "id": "qwen4-max",
+          "name": "Qwen4 Max",
+          "score": 1,
+          "raw_score": 983.1933,
+          "index": 39,
+          "cost_per_task_aa": 2.38,
+          "cost_per_task_opencode": 2.38,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.03966667,
+          "training": false,
+          "limited_regions": false
+        },
+        {
           "id": "claude-haiku-5-5",
           "name": "Claude Haiku 5.5",
           "score": 0.9,
@@ -699,30 +713,16 @@
           "limited_regions": false
         },
         {
-          "id": "qwen4-max",
-          "name": "Qwen4 Max",
-          "score": 0.7,
-          "raw_score": 641.0959,
-          "index": 39,
-          "cost_per_task_aa": 3.65,
-          "cost_per_task_opencode": 3.65,
-          "adjustment_factor": 1,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.06083333,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "glm-5.4",
           "name": "GLM-5.4",
-          "score": 0.4,
-          "raw_score": 337.8995,
+          "score": 0.3,
+          "raw_score": 240,
           "index": 37,
-          "cost_per_task_aa": 6.57,
-          "cost_per_task_opencode": 6.57,
+          "cost_per_task_aa": 9.25,
+          "cost_per_task_opencode": 9.25,
           "adjustment_factor": 1,
           "monthly_limit": 60,
-          "franchise_pct_per_task": 0.1095,
+          "franchise_pct_per_task": 0.15416667,
           "training": false,
           "limited_regions": false
         },
