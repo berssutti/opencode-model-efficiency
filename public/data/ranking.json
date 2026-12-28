@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:53:57.856Z",
+  "generated_at": "2026-12-28T15:58:14.735Z",
   "intelligence_index_version": "5.1",
   "plans": {
     "go": {
@@ -58,7 +58,7 @@
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.018,
           "training": false,
-          "limited_regions": false
+          "limited_regions": true
         },
         {
           "id": "glm-5.3-flash",
@@ -242,7 +242,7 @@
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.018,
           "training": false,
-          "limited_regions": false
+          "limited_regions": true
         },
         {
           "id": "mimo-v2.6-pro",
@@ -428,7 +428,7 @@
           "monthly_limit": 60,
           "franchise_pct_per_task": 0.0045,
           "training": false,
-          "limited_regions": false
+          "limited_regions": true
         },
         {
           "id": "mimo-v2.6-pro",
@@ -612,7 +612,7 @@
           "monthly_limit": 60,
           "franchise_pct_per_task": 0.0045,
           "training": false,
-          "limited_regions": false
+          "limited_regions": true
         },
         {
           "id": "mimo-v2.6-pro",
