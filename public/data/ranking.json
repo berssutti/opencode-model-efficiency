@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:58:14.735Z",
+  "generated_at": "2026-12-29T14:46:48.575Z",
   "intelligence_index_version": "5.1",
   "plans": {
     "go": {
@@ -31,6 +31,20 @@
           "franchise_pct_per_task": 0.00585,
           "training": false,
           "limited_regions": false
+        },
+        {
+          "id": "subq-savant-1.5",
+          "name": "SubQ Savant 1.5",
+          "score": 9.6,
+          "raw_score": 2608.6957,
+          "index": 40,
+          "cost_per_task_aa": 0.92,
+          "cost_per_task_opencode": 0.92,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.01533333,
+          "training": false,
+          "limited_regions": true
         },
         {
           "id": "hy4",
@@ -87,20 +101,6 @@
           "franchise_pct_per_task": 0.02148147,
           "training": false,
           "limited_regions": false
-        },
-        {
-          "id": "subq-savant-1.5",
-          "name": "SubQ Savant 1.5",
-          "score": 4.8,
-          "raw_score": 1304.3478,
-          "index": 40,
-          "cost_per_task_aa": 0.92,
-          "cost_per_task_opencode": 0.92,
-          "adjustment_factor": 1,
-          "monthly_limit": 30,
-          "franchise_pct_per_task": 0.03066667,
-          "training": false,
-          "limited_regions": true
         },
         {
           "id": "minimax-m4",
@@ -217,6 +217,20 @@
           "limited_regions": false
         },
         {
+          "id": "subq-savant-1.5",
+          "name": "SubQ Savant 1.5",
+          "score": 10.4,
+          "raw_score": 2478.2609,
+          "index": 38,
+          "cost_per_task_aa": 0.92,
+          "cost_per_task_opencode": 0.92,
+          "adjustment_factor": 1,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.01533333,
+          "training": false,
+          "limited_regions": true
+        },
+        {
           "id": "hy4",
           "name": "Hy4",
           "score": 6.8,
@@ -257,20 +271,6 @@
           "franchise_pct_per_task": 0.02148147,
           "training": false,
           "limited_regions": false
-        },
-        {
-          "id": "subq-savant-1.5",
-          "name": "SubQ Savant 1.5",
-          "score": 5.2,
-          "raw_score": 1239.1304,
-          "index": 38,
-          "cost_per_task_aa": 0.92,
-          "cost_per_task_opencode": 0.92,
-          "adjustment_factor": 1,
-          "monthly_limit": 30,
-          "franchise_pct_per_task": 0.03066667,
-          "training": false,
-          "limited_regions": true
         },
         {
           "id": "glm-5.3-flash",
@@ -403,6 +403,20 @@
           "limited_regions": false
         },
         {
+          "id": "subq-savant-1.5",
+          "name": "SubQ Savant 1.5",
+          "score": 9.6,
+          "raw_score": 10434.7826,
+          "index": 40,
+          "cost_per_task_aa": 0.92,
+          "cost_per_task_opencode": 0.92,
+          "adjustment_factor": 1,
+          "monthly_limit": 240,
+          "franchise_pct_per_task": 0.00383333,
+          "training": false,
+          "limited_regions": true
+        },
+        {
           "id": "hy4",
           "name": "Hy4",
           "score": 7.1,
@@ -443,20 +457,6 @@
           "franchise_pct_per_task": 0.00537037,
           "training": false,
           "limited_regions": false
-        },
-        {
-          "id": "subq-savant-1.5",
-          "name": "SubQ Savant 1.5",
-          "score": 4.8,
-          "raw_score": 5217.3913,
-          "index": 40,
-          "cost_per_task_aa": 0.92,
-          "cost_per_task_opencode": 0.92,
-          "adjustment_factor": 1,
-          "monthly_limit": 120,
-          "franchise_pct_per_task": 0.00766667,
-          "training": false,
-          "limited_regions": true
         },
         {
           "id": "glm-5.3-flash",
@@ -587,6 +587,20 @@
           "limited_regions": false
         },
         {
+          "id": "subq-savant-1.5",
+          "name": "SubQ Savant 1.5",
+          "score": 10.4,
+          "raw_score": 9913.0435,
+          "index": 38,
+          "cost_per_task_aa": 0.92,
+          "cost_per_task_opencode": 0.92,
+          "adjustment_factor": 1,
+          "monthly_limit": 240,
+          "franchise_pct_per_task": 0.00383333,
+          "training": false,
+          "limited_regions": true
+        },
+        {
           "id": "hy4",
           "name": "Hy4",
           "score": 6.8,
@@ -627,20 +641,6 @@
           "franchise_pct_per_task": 0.00537037,
           "training": false,
           "limited_regions": false
-        },
-        {
-          "id": "subq-savant-1.5",
-          "name": "SubQ Savant 1.5",
-          "score": 5.2,
-          "raw_score": 4956.5217,
-          "index": 38,
-          "cost_per_task_aa": 0.92,
-          "cost_per_task_opencode": 0.92,
-          "adjustment_factor": 1,
-          "monthly_limit": 120,
-          "franchise_pct_per_task": 0.00766667,
-          "training": false,
-          "limited_regions": true
         },
         {
           "id": "glm-5.3-flash",

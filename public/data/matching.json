@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T15:58:14.735Z",
+  "generated_at": "2026-12-29T14:46:48.575Z",
   "source": "api",
-  "candidates_checked": 828,
+  "candidates_checked": 834,
   "models": [
     {
       "opencode_id": "deepseek-v4.1-flash",
@@ -441,7 +441,11 @@
       "opencode_id": "kimi-k3.2-flash",
       "status": "variant_mismatch",
       "candidates": [
-        "kimi-k3-2-flash"
+        "kimi-k3-2-flash",
+        "kimi-k3-2-flash-high",
+        "kimi-k3-2-flash-low",
+        "kimi-k3-2-flash-medium",
+        "kimi-k3-2-flash-xhigh"
       ],
       "opencode_name": "Kimi K3.2 Flash",
       "accepted": false
