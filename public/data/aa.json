@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:54:14.358Z",
+  "generated_at": "2026-12-31T14:08:35.341Z",
   "intelligence_index_version": "5.1",
   "models": [
     {
@@ -37,7 +37,7 @@
       "creator": "SpaceXAI",
       "intelligence_index": 34,
       "engineering_index": 39,
-      "cost_per_task": 16.07,
+      "cost_per_task": 14.48,
       "prices": {
         "input": 2,
         "output": 6,

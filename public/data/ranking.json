@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:54:14.358Z",
+  "generated_at": "2026-12-31T14:08:35.341Z",
   "intelligence_index_version": "5.1",
   "plans": {
     "go": {
@@ -47,20 +47,6 @@
           "limited_regions": true
         },
         {
-          "id": "hy4",
-          "name": "Hy4",
-          "score": 7.1,
-          "raw_score": 1910.9882,
-          "index": 38,
-          "cost_per_task_aa": 1.19,
-          "cost_per_task_opencode": 1.1931,
-          "adjustment_factor": 1.0026,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.019885,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "gpt-6-luna",
           "name": "GPT-6 Luna",
           "score": 6,
@@ -99,6 +85,20 @@
           "adjustment_factor": 1.0069,
           "monthly_limit": 15,
           "franchise_pct_per_task": 0.02148147,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "hy4",
+          "name": "Hy4",
+          "score": 1.8,
+          "raw_score": 477.747,
+          "index": 38,
+          "cost_per_task_aa": 1.19,
+          "cost_per_task_opencode": 1.1931,
+          "adjustment_factor": 1.0026,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.07954,
           "training": false,
           "limited_regions": false
         },
@@ -176,13 +176,13 @@
           "id": "grok-4.7",
           "name": "Grok 4.7",
           "score": 0.1,
-          "raw_score": 36.4032,
+          "raw_score": 40.4006,
           "index": 39,
-          "cost_per_task_aa": 16.07,
-          "cost_per_task_opencode": 16.07,
+          "cost_per_task_aa": 14.48,
+          "cost_per_task_opencode": 14.48,
           "adjustment_factor": 1,
           "monthly_limit": 15,
-          "franchise_pct_per_task": 1.07133333,
+          "franchise_pct_per_task": 0.96533333,
           "training": false,
           "limited_regions": true
         }
@@ -231,20 +231,6 @@
           "limited_regions": true
         },
         {
-          "id": "hy4",
-          "name": "Hy4",
-          "score": 6.8,
-          "raw_score": 1609.2532,
-          "index": 32,
-          "cost_per_task_aa": 1.19,
-          "cost_per_task_opencode": 1.1931,
-          "adjustment_factor": 1.0026,
-          "monthly_limit": 60,
-          "franchise_pct_per_task": 0.019885,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "gpt-6-luna",
           "name": "GPT-6 Luna",
           "score": 5.6,
@@ -283,6 +269,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 60,
           "franchise_pct_per_task": 0.021,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "hy4",
+          "name": "Hy4",
+          "score": 1.7,
+          "raw_score": 402.3133,
+          "index": 32,
+          "cost_per_task_aa": 1.19,
+          "cost_per_task_opencode": 1.1931,
+          "adjustment_factor": 1.0026,
+          "monthly_limit": 15,
+          "franchise_pct_per_task": 0.07954,
           "training": false,
           "limited_regions": false
         },
@@ -360,13 +360,13 @@
           "id": "grok-4.7",
           "name": "Grok 4.7",
           "score": 0.1,
-          "raw_score": 31.7362,
+          "raw_score": 35.221,
           "index": 34,
-          "cost_per_task_aa": 16.07,
-          "cost_per_task_opencode": 16.07,
+          "cost_per_task_aa": 14.48,
+          "cost_per_task_opencode": 14.48,
           "adjustment_factor": 1,
           "monthly_limit": 15,
-          "franchise_pct_per_task": 1.07133333,
+          "franchise_pct_per_task": 0.96533333,
           "training": false,
           "limited_regions": true
         }
@@ -417,20 +417,6 @@
           "limited_regions": true
         },
         {
-          "id": "hy4",
-          "name": "Hy4",
-          "score": 7.1,
-          "raw_score": 7643.9527,
-          "index": 38,
-          "cost_per_task_aa": 1.19,
-          "cost_per_task_opencode": 1.1931,
-          "adjustment_factor": 1.0026,
-          "monthly_limit": 240,
-          "franchise_pct_per_task": 0.00497125,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "gpt-6-luna",
           "name": "GPT-6 Luna",
           "score": 6,
@@ -469,6 +455,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 180,
           "franchise_pct_per_task": 0.007,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "hy4",
+          "name": "Hy4",
+          "score": 1.8,
+          "raw_score": 1910.9882,
+          "index": 38,
+          "cost_per_task_aa": 1.19,
+          "cost_per_task_opencode": 1.1931,
+          "adjustment_factor": 1.0026,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.019885,
           "training": false,
           "limited_regions": false
         },
@@ -546,13 +546,13 @@
           "id": "grok-4.7",
           "name": "Grok 4.7",
           "score": 0.1,
-          "raw_score": 145.6129,
+          "raw_score": 161.6022,
           "index": 39,
-          "cost_per_task_aa": 16.07,
-          "cost_per_task_opencode": 16.07,
+          "cost_per_task_aa": 14.48,
+          "cost_per_task_opencode": 14.48,
           "adjustment_factor": 1,
           "monthly_limit": 60,
-          "franchise_pct_per_task": 0.26783333,
+          "franchise_pct_per_task": 0.24133333,
           "training": false,
           "limited_regions": true
         }
@@ -601,20 +601,6 @@
           "limited_regions": true
         },
         {
-          "id": "hy4",
-          "name": "Hy4",
-          "score": 6.8,
-          "raw_score": 6437.0128,
-          "index": 32,
-          "cost_per_task_aa": 1.19,
-          "cost_per_task_opencode": 1.1931,
-          "adjustment_factor": 1.0026,
-          "monthly_limit": 240,
-          "franchise_pct_per_task": 0.00497125,
-          "training": false,
-          "limited_regions": false
-        },
-        {
           "id": "gpt-6-luna",
           "name": "GPT-6 Luna",
           "score": 5.6,
@@ -653,6 +639,20 @@
           "adjustment_factor": 1,
           "monthly_limit": 180,
           "franchise_pct_per_task": 0.007,
+          "training": false,
+          "limited_regions": false
+        },
+        {
+          "id": "hy4",
+          "name": "Hy4",
+          "score": 1.7,
+          "raw_score": 1609.2532,
+          "index": 32,
+          "cost_per_task_aa": 1.19,
+          "cost_per_task_opencode": 1.1931,
+          "adjustment_factor": 1.0026,
+          "monthly_limit": 60,
+          "franchise_pct_per_task": 0.019885,
           "training": false,
           "limited_regions": false
         },
@@ -730,13 +730,13 @@
           "id": "grok-4.7",
           "name": "Grok 4.7",
           "score": 0.1,
-          "raw_score": 126.9446,
+          "raw_score": 140.884,
           "index": 34,
-          "cost_per_task_aa": 16.07,
-          "cost_per_task_opencode": 16.07,
+          "cost_per_task_aa": 14.48,
+          "cost_per_task_opencode": 14.48,
           "adjustment_factor": 1,
           "monthly_limit": 60,
-          "franchise_pct_per_task": 0.26783333,
+          "franchise_pct_per_task": 0.24133333,
           "training": false,
           "limited_regions": true
         }
@@ -872,16 +872,6 @@
           "reason": "sem correspondência na Artificial Analysis"
         },
         {
-          "id": "glm-5.3-fast",
-          "name": "GLM-5.3 Fast",
-          "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
-          "id": "kimi-k3.1-pro-fast",
-          "name": "Kimi K3.1 Pro Fast",
-          "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
           "id": "kimi-k3.2-flash",
           "name": "Kimi K3.2 Flash",
           "reason": "sem correspondência na Artificial Analysis"
@@ -1016,16 +1006,6 @@
         {
           "id": "jev-1.16",
           "name": "Jev 1.16",
-          "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
-          "id": "glm-5.3-fast",
-          "name": "GLM-5.3 Fast",
-          "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
-          "id": "kimi-k3.1-pro-fast",
-          "name": "Kimi K3.1 Pro Fast",
           "reason": "sem correspondência na Artificial Analysis"
         },
         {
@@ -1168,16 +1148,6 @@
           "reason": "sem correspondência na Artificial Analysis"
         },
         {
-          "id": "glm-5.3-fast",
-          "name": "GLM-5.3 Fast",
-          "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
-          "id": "kimi-k3.1-pro-fast",
-          "name": "Kimi K3.1 Pro Fast",
-          "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
           "id": "kimi-k3.2-flash",
           "name": "Kimi K3.2 Flash",
           "reason": "sem correspondência na Artificial Analysis"
@@ -1312,16 +1282,6 @@
         {
           "id": "jev-1.16",
           "name": "Jev 1.16",
-          "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
-          "id": "glm-5.3-fast",
-          "name": "GLM-5.3 Fast",
-          "reason": "sem correspondência na Artificial Analysis"
-        },
-        {
-          "id": "kimi-k3.1-pro-fast",
-          "name": "Kimi K3.1 Pro Fast",
           "reason": "sem correspondência na Artificial Analysis"
         },
         {
