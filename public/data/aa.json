@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T14:08:35.341Z",
+  "generated_at": "2027-01-01T14:44:51.053Z",
   "intelligence_index_version": "5.1",
   "models": [
     {
@@ -34,7 +34,7 @@
       "opencode_id": "grok-4.7",
       "slug": "grok-4-7",
       "name": "Grok 4.7 (Xhigh)",
-      "creator": "SpaceXAI",
+      "creator": "SpaceX",
       "intelligence_index": 34,
       "engineering_index": 39,
       "cost_per_task": 14.48,

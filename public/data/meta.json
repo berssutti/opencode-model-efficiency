@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T14:08:35.341Z",
+  "generated_at": "2027-01-01T14:44:51.053Z",
   "aa_intelligence_index_version": "5.1",
   "counts": {
     "opencode_models": 40,
     "matched": 22,
     "ranked_coding": 13,
     "ranked_general": 13,
-    "aa_models": 835,
+    "aa_models": 839,
     "unmatched": 18
   }
 }
